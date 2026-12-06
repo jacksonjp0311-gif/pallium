@@ -1,0 +1,5316 @@
+{
+  "status": "Open",
+  "model": "Qwen4-35B-A3B-Q4_K_M",
+  "build": "b12977",
+  "prompts_sha256": "4983da5d79580aa19035f2fbd84c001bd627b557961b9d567d4c1ffa45d602e3",
+  "position": "final prompt token",
+  "std_ddof": 0,
+  "measurements": [
+    {
+      "prompt_id": "p01",
+      "layer": 1,
+      "theta_radians": 0.215939,
+      "theta_degrees": 12.3724
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 2,
+      "theta_radians": 0.223419,
+      "theta_degrees": 12.801
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 3,
+      "theta_radians": 0.26587,
+      "theta_degrees": 15.2332
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 4,
+      "theta_radians": 0.221112,
+      "theta_degrees": 12.6688
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 5,
+      "theta_radians": 0.354369,
+      "theta_degrees": 20.3038
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 6,
+      "theta_radians": 0.225091,
+      "theta_degrees": 12.8968
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 7,
+      "theta_radians": 0.171065,
+      "theta_degrees": 9.8013
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 8,
+      "theta_radians": 0.253081,
+      "theta_degrees": 14.5005
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 9,
+      "theta_radians": 0.261805,
+      "theta_degrees": 15.0003
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 10,
+      "theta_radians": 0.27642,
+      "theta_degrees": 15.8377
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 11,
+      "theta_radians": 0.398133,
+      "theta_degrees": 22.8114
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 12,
+      "theta_radians": 0.378328,
+      "theta_degrees": 21.6766
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 13,
+      "theta_radians": 0.440331,
+      "theta_degrees": 25.2291
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 14,
+      "theta_radians": 0.479733,
+      "theta_degrees": 27.4867
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 15,
+      "theta_radians": 0.276518,
+      "theta_degrees": 15.8433
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 16,
+      "theta_radians": 0.268546,
+      "theta_degrees": 15.3866
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 17,
+      "theta_radians": 0.428487,
+      "theta_degrees": 24.5505
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 18,
+      "theta_radians": 0.41888,
+      "theta_degrees": 24.0
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 19,
+      "theta_radians": 0.257385,
+      "theta_degrees": 14.7471
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 20,
+      "theta_radians": 0.283177,
+      "theta_degrees": 16.2248
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 21,
+      "theta_radians": 0.433958,
+      "theta_degrees": 24.864
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 22,
+      "theta_radians": 0.682265,
+      "theta_degrees": 39.0909
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 23,
+      "theta_radians": 0.511932,
+      "theta_degrees": 29.3315
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 24,
+      "theta_radians": 0.281069,
+      "theta_degrees": 16.1041
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 25,
+      "theta_radians": 0.567189,
+      "theta_degrees": 32.4975
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 26,
+      "theta_radians": 0.69844,
+      "theta_degrees": 40.0177
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 27,
+      "theta_radians": 0.096486,
+      "theta_degrees": 5.5283
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 28,
+      "theta_radians": 0.141929,
+      "theta_degrees": 8.1319
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 29,
+      "theta_radians": 0.451764,
+      "theta_degrees": 25.8842
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 30,
+      "theta_radians": 0.129387,
+      "theta_degrees": 7.4133
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 31,
+      "theta_radians": 0.152906,
+      "theta_degrees": 8.7609
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 32,
+      "theta_radians": 0.102436,
+      "theta_degrees": 5.8692
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 33,
+      "theta_radians": 0.602273,
+      "theta_degrees": 34.5077
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 34,
+      "theta_radians": 0.120602,
+      "theta_degrees": 6.91
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 35,
+      "theta_radians": 0.114583,
+      "theta_degrees": 6.5651
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 36,
+      "theta_radians": 0.600188,
+      "theta_degrees": 34.3883
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 37,
+      "theta_radians": 0.227302,
+      "theta_degrees": 13.0235
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 38,
+      "theta_radians": 0.221558,
+      "theta_degrees": 12.6943
+    },
+    {
+      "prompt_id": "p01",
+      "layer": 39,
+      "theta_radians": 0.335758,
+      "theta_degrees": 19.2375
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 1,
+      "theta_radians": 0.251177,
+      "theta_degrees": 14.3914
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 2,
+      "theta_radians": 0.191559,
+      "theta_degrees": 10.9755
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 3,
+      "theta_radians": 0.325173,
+      "theta_degrees": 18.631
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 4,
+      "theta_radians": 0.793108,
+      "theta_degrees": 45.4418
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 5,
+      "theta_radians": 0.275688,
+      "theta_degrees": 15.7958
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 6,
+      "theta_radians": 0.162568,
+      "theta_degrees": 9.3145
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 7,
+      "theta_radians": 0.155376,
+      "theta_degrees": 8.9024
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 8,
+      "theta_radians": 0.145987,
+      "theta_degrees": 8.3644
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 9,
+      "theta_radians": 0.226761,
+      "theta_degrees": 12.9924
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 10,
+      "theta_radians": 0.23498,
+      "theta_degrees": 13.4633
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 11,
+      "theta_radians": 0.282311,
+      "theta_degrees": 16.1752
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 12,
+      "theta_radians": 0.338042,
+      "theta_degrees": 19.3684
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 13,
+      "theta_radians": 0.433443,
+      "theta_degrees": 24.8345
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 14,
+      "theta_radians": 0.519384,
+      "theta_degrees": 29.7585
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 15,
+      "theta_radians": 0.259763,
+      "theta_degrees": 14.8833
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 16,
+      "theta_radians": 0.267872,
+      "theta_degrees": 15.3479
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 17,
+      "theta_radians": 0.451615,
+      "theta_degrees": 25.8756
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 18,
+      "theta_radians": 0.45119,
+      "theta_degrees": 25.8513
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 19,
+      "theta_radians": 0.159116,
+      "theta_degrees": 9.1167
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 20,
+      "theta_radians": 0.25437,
+      "theta_degrees": 14.5743
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 21,
+      "theta_radians": 0.444636,
+      "theta_degrees": 25.4757
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 22,
+      "theta_radians": 0.624034,
+      "theta_degrees": 35.7545
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 23,
+      "theta_radians": 0.625012,
+      "theta_degrees": 35.8106
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 24,
+      "theta_radians": 0.315749,
+      "theta_degrees": 18.0911
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 25,
+      "theta_radians": 0.628065,
+      "theta_degrees": 35.9855
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 26,
+      "theta_radians": 0.686652,
+      "theta_degrees": 39.3423
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 27,
+      "theta_radians": 0.110533,
+      "theta_degrees": 6.333
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 28,
+      "theta_radians": 0.107538,
+      "theta_degrees": 6.1615
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 29,
+      "theta_radians": 0.606933,
+      "theta_degrees": 34.7747
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 30,
+      "theta_radians": 0.113074,
+      "theta_degrees": 6.4787
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 31,
+      "theta_radians": 0.16312,
+      "theta_degrees": 9.3461
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 32,
+      "theta_radians": 0.148622,
+      "theta_degrees": 8.5154
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 33,
+      "theta_radians": 0.561545,
+      "theta_degrees": 32.1742
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 34,
+      "theta_radians": 0.144993,
+      "theta_degrees": 8.3075
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 35,
+      "theta_radians": 0.211242,
+      "theta_degrees": 12.1033
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 36,
+      "theta_radians": 0.656971,
+      "theta_degrees": 37.6416
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 37,
+      "theta_radians": 0.198273,
+      "theta_degrees": 11.3602
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 38,
+      "theta_radians": 0.161507,
+      "theta_degrees": 9.2537
+    },
+    {
+      "prompt_id": "p02",
+      "layer": 39,
+      "theta_radians": 0.251541,
+      "theta_degrees": 14.4122
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 1,
+      "theta_radians": 0.249864,
+      "theta_degrees": 14.3161
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 2,
+      "theta_radians": 0.234644,
+      "theta_degrees": 13.4441
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 3,
+      "theta_radians": 0.336773,
+      "theta_degrees": 19.2957
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 4,
+      "theta_radians": 0.473316,
+      "theta_degrees": 27.119
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 5,
+      "theta_radians": 0.355111,
+      "theta_degrees": 20.3464
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 6,
+      "theta_radians": 0.218091,
+      "theta_degrees": 12.4957
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 7,
+      "theta_radians": 0.163608,
+      "theta_degrees": 9.374
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 8,
+      "theta_radians": 0.159864,
+      "theta_degrees": 9.1595
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 9,
+      "theta_radians": 0.270424,
+      "theta_degrees": 15.4942
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 10,
+      "theta_radians": 0.296867,
+      "theta_degrees": 17.0092
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 11,
+      "theta_radians": 0.350578,
+      "theta_degrees": 20.0866
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 12,
+      "theta_radians": 0.380288,
+      "theta_degrees": 21.7889
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 13,
+      "theta_radians": 0.850679,
+      "theta_degrees": 48.7403
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 14,
+      "theta_radians": 0.432009,
+      "theta_degrees": 24.7523
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 15,
+      "theta_radians": 0.227539,
+      "theta_degrees": 13.037
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 16,
+      "theta_radians": 0.291146,
+      "theta_degrees": 16.6814
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 17,
+      "theta_radians": 0.440268,
+      "theta_degrees": 25.2255
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 18,
+      "theta_radians": 0.39337,
+      "theta_degrees": 22.5384
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 19,
+      "theta_radians": 0.153612,
+      "theta_degrees": 8.8013
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 20,
+      "theta_radians": 0.184507,
+      "theta_degrees": 10.5715
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 21,
+      "theta_radians": 0.317987,
+      "theta_degrees": 18.2193
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 22,
+      "theta_radians": 0.663488,
+      "theta_degrees": 38.0151
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 23,
+      "theta_radians": 0.701817,
+      "theta_degrees": 40.2111
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 24,
+      "theta_radians": 0.219644,
+      "theta_degrees": 12.5847
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 25,
+      "theta_radians": 0.568072,
+      "theta_degrees": 32.5482
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 26,
+      "theta_radians": 0.478478,
+      "theta_degrees": 27.4147
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 27,
+      "theta_radians": 0.11326,
+      "theta_degrees": 6.4893
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 28,
+      "theta_radians": 0.144366,
+      "theta_degrees": 8.2716
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 29,
+      "theta_radians": 0.468698,
+      "theta_degrees": 26.8544
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 30,
+      "theta_radians": 0.126837,
+      "theta_degrees": 7.2672
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 31,
+      "theta_radians": 0.128384,
+      "theta_degrees": 7.3558
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 32,
+      "theta_radians": 0.187863,
+      "theta_degrees": 10.7638
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 33,
+      "theta_radians": 0.611631,
+      "theta_degrees": 35.0439
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 34,
+      "theta_radians": 0.158408,
+      "theta_degrees": 9.0761
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 35,
+      "theta_radians": 0.128567,
+      "theta_degrees": 7.3664
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 36,
+      "theta_radians": 0.364006,
+      "theta_degrees": 20.856
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 37,
+      "theta_radians": 0.245847,
+      "theta_degrees": 14.086
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 38,
+      "theta_radians": 0.191751,
+      "theta_degrees": 10.9865
+    },
+    {
+      "prompt_id": "p03",
+      "layer": 39,
+      "theta_radians": 0.25182,
+      "theta_degrees": 14.4282
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 1,
+      "theta_radians": 0.235203,
+      "theta_degrees": 13.4761
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 2,
+      "theta_radians": 0.137929,
+      "theta_degrees": 7.9028
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 3,
+      "theta_radians": 0.249389,
+      "theta_degrees": 14.2889
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 4,
+      "theta_radians": 0.247177,
+      "theta_degrees": 14.1622
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 5,
+      "theta_radians": 0.309718,
+      "theta_degrees": 17.7455
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 6,
+      "theta_radians": 0.130687,
+      "theta_degrees": 7.4878
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 7,
+      "theta_radians": 0.088879,
+      "theta_degrees": 5.0924
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 8,
+      "theta_radians": 0.141382,
+      "theta_degrees": 8.1006
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 9,
+      "theta_radians": 0.215985,
+      "theta_degrees": 12.375
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 10,
+      "theta_radians": 0.226351,
+      "theta_degrees": 12.9689
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 11,
+      "theta_radians": 0.298908,
+      "theta_degrees": 17.1262
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 12,
+      "theta_radians": 0.379326,
+      "theta_degrees": 21.7338
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 13,
+      "theta_radians": 0.471278,
+      "theta_degrees": 27.0022
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 14,
+      "theta_radians": 0.512213,
+      "theta_degrees": 29.3476
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 15,
+      "theta_radians": 0.270545,
+      "theta_degrees": 15.5011
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 16,
+      "theta_radians": 0.283044,
+      "theta_degrees": 16.2172
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 17,
+      "theta_radians": 0.503827,
+      "theta_degrees": 28.8672
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 18,
+      "theta_radians": 0.435509,
+      "theta_degrees": 24.9528
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 19,
+      "theta_radians": 0.168481,
+      "theta_degrees": 9.6533
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 20,
+      "theta_radians": 0.284546,
+      "theta_degrees": 16.3033
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 21,
+      "theta_radians": 0.389376,
+      "theta_degrees": 22.3096
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 22,
+      "theta_radians": 0.755673,
+      "theta_degrees": 43.2969
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 23,
+      "theta_radians": 0.483304,
+      "theta_degrees": 27.6913
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 24,
+      "theta_radians": 0.31744,
+      "theta_degrees": 18.188
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 25,
+      "theta_radians": 0.636541,
+      "theta_degrees": 36.4711
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 26,
+      "theta_radians": 0.578426,
+      "theta_degrees": 33.1413
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 27,
+      "theta_radians": 0.111368,
+      "theta_degrees": 6.3809
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 28,
+      "theta_radians": 0.136623,
+      "theta_degrees": 7.8279
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 29,
+      "theta_radians": 0.475873,
+      "theta_degrees": 27.2655
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 30,
+      "theta_radians": 0.156131,
+      "theta_degrees": 8.9457
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 31,
+      "theta_radians": 0.135539,
+      "theta_degrees": 7.7658
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 32,
+      "theta_radians": 0.127927,
+      "theta_degrees": 7.3297
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 33,
+      "theta_radians": 0.568552,
+      "theta_degrees": 32.5757
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 34,
+      "theta_radians": 0.119964,
+      "theta_degrees": 6.8734
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 35,
+      "theta_radians": 0.123741,
+      "theta_degrees": 7.0898
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 36,
+      "theta_radians": 0.443291,
+      "theta_degrees": 25.3987
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 37,
+      "theta_radians": 0.242395,
+      "theta_degrees": 13.8882
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 38,
+      "theta_radians": 0.256973,
+      "theta_degrees": 14.7235
+    },
+    {
+      "prompt_id": "p04",
+      "layer": 39,
+      "theta_radians": 0.30119,
+      "theta_degrees": 17.2569
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 1,
+      "theta_radians": 0.254194,
+      "theta_degrees": 14.5642
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 2,
+      "theta_radians": 0.183269,
+      "theta_degrees": 10.5006
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 3,
+      "theta_radians": 0.311601,
+      "theta_degrees": 17.8534
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 4,
+      "theta_radians": 0.283507,
+      "theta_degrees": 16.2438
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 5,
+      "theta_radians": 0.344847,
+      "theta_degrees": 19.7583
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 6,
+      "theta_radians": 0.129444,
+      "theta_degrees": 7.4166
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 7,
+      "theta_radians": 0.080326,
+      "theta_degrees": 4.6023
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 8,
+      "theta_radians": 0.108491,
+      "theta_degrees": 6.2161
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 9,
+      "theta_radians": 0.206258,
+      "theta_degrees": 11.8177
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 10,
+      "theta_radians": 0.222336,
+      "theta_degrees": 12.7389
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 11,
+      "theta_radians": 0.322435,
+      "theta_degrees": 18.4742
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 12,
+      "theta_radians": 0.410297,
+      "theta_degrees": 23.5083
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 13,
+      "theta_radians": 0.524248,
+      "theta_degrees": 30.0372
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 14,
+      "theta_radians": 0.493469,
+      "theta_degrees": 28.2737
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 15,
+      "theta_radians": 0.247943,
+      "theta_degrees": 14.2061
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 16,
+      "theta_radians": 0.266782,
+      "theta_degrees": 15.2855
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 17,
+      "theta_radians": 0.495245,
+      "theta_degrees": 28.3754
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 18,
+      "theta_radians": 0.444254,
+      "theta_degrees": 25.4539
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 19,
+      "theta_radians": 0.132862,
+      "theta_degrees": 7.6124
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 20,
+      "theta_radians": 0.157093,
+      "theta_degrees": 9.0008
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 21,
+      "theta_radians": 0.404628,
+      "theta_degrees": 23.1835
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 22,
+      "theta_radians": 0.861772,
+      "theta_degrees": 49.3759
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 23,
+      "theta_radians": 0.606237,
+      "theta_degrees": 34.7348
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 24,
+      "theta_radians": 0.172531,
+      "theta_degrees": 9.8853
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 25,
+      "theta_radians": 0.614882,
+      "theta_degrees": 35.2301
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 26,
+      "theta_radians": 0.719174,
+      "theta_degrees": 41.2056
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 27,
+      "theta_radians": 0.080562,
+      "theta_degrees": 4.6158
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 28,
+      "theta_radians": 0.08829,
+      "theta_degrees": 5.0587
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 29,
+      "theta_radians": 0.570714,
+      "theta_degrees": 32.6995
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 30,
+      "theta_radians": 0.090346,
+      "theta_degrees": 5.1765
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 31,
+      "theta_radians": 0.151823,
+      "theta_degrees": 8.6988
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 32,
+      "theta_radians": 0.09227,
+      "theta_degrees": 5.2867
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 33,
+      "theta_radians": 0.490659,
+      "theta_degrees": 28.1127
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 34,
+      "theta_radians": 0.087911,
+      "theta_degrees": 5.0369
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 35,
+      "theta_radians": 0.157681,
+      "theta_degrees": 9.0344
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 36,
+      "theta_radians": 0.563745,
+      "theta_degrees": 32.3002
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 37,
+      "theta_radians": 0.193141,
+      "theta_degrees": 11.0661
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 38,
+      "theta_radians": 0.136807,
+      "theta_degrees": 7.8385
+    },
+    {
+      "prompt_id": "p05",
+      "layer": 39,
+      "theta_radians": 0.230286,
+      "theta_degrees": 13.1944
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 1,
+      "theta_radians": 0.240879,
+      "theta_degrees": 13.8013
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 2,
+      "theta_radians": 0.228838,
+      "theta_degrees": 13.1114
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 3,
+      "theta_radians": 0.329035,
+      "theta_degrees": 18.8523
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 4,
+      "theta_radians": 0.270974,
+      "theta_degrees": 15.5257
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 5,
+      "theta_radians": 0.30745,
+      "theta_degrees": 17.6156
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 6,
+      "theta_radians": 0.226126,
+      "theta_degrees": 12.9561
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 7,
+      "theta_radians": 0.142654,
+      "theta_degrees": 8.1735
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 8,
+      "theta_radians": 0.15424,
+      "theta_degrees": 8.8373
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 9,
+      "theta_radians": 0.26775,
+      "theta_degrees": 15.341
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 10,
+      "theta_radians": 0.281386,
+      "theta_degrees": 16.1222
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 11,
+      "theta_radians": 0.304636,
+      "theta_degrees": 17.4543
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 12,
+      "theta_radians": 0.352746,
+      "theta_degrees": 20.2109
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 13,
+      "theta_radians": 0.470184,
+      "theta_degrees": 26.9396
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 14,
+      "theta_radians": 0.506109,
+      "theta_degrees": 28.9979
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 15,
+      "theta_radians": 0.237104,
+      "theta_degrees": 13.5851
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 16,
+      "theta_radians": 0.302196,
+      "theta_degrees": 17.3146
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 17,
+      "theta_radians": 0.463705,
+      "theta_degrees": 26.5684
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 18,
+      "theta_radians": 0.447011,
+      "theta_degrees": 25.6118
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 19,
+      "theta_radians": 0.196115,
+      "theta_degrees": 11.2366
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 20,
+      "theta_radians": 0.283754,
+      "theta_degrees": 16.2579
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 21,
+      "theta_radians": 0.350556,
+      "theta_degrees": 20.0854
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 22,
+      "theta_radians": 0.631424,
+      "theta_degrees": 36.1779
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 23,
+      "theta_radians": 0.524077,
+      "theta_degrees": 30.0274
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 24,
+      "theta_radians": 0.363923,
+      "theta_degrees": 20.8512
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 25,
+      "theta_radians": 0.571755,
+      "theta_degrees": 32.7591
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 26,
+      "theta_radians": 0.558682,
+      "theta_degrees": 32.0101
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 27,
+      "theta_radians": 0.105854,
+      "theta_degrees": 6.065
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 28,
+      "theta_radians": 0.114819,
+      "theta_degrees": 6.5786
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 29,
+      "theta_radians": 0.44988,
+      "theta_degrees": 25.7762
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 30,
+      "theta_radians": 0.157603,
+      "theta_degrees": 9.03
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 31,
+      "theta_radians": 0.241603,
+      "theta_degrees": 13.8428
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 32,
+      "theta_radians": 0.218922,
+      "theta_degrees": 12.5433
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 33,
+      "theta_radians": 0.564634,
+      "theta_degrees": 32.3511
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 34,
+      "theta_radians": 0.143344,
+      "theta_degrees": 8.213
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 35,
+      "theta_radians": 0.205622,
+      "theta_degrees": 11.7813
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 36,
+      "theta_radians": 0.616099,
+      "theta_degrees": 35.2999
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 37,
+      "theta_radians": 0.248922,
+      "theta_degrees": 14.2622
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 38,
+      "theta_radians": 0.153888,
+      "theta_degrees": 8.8172
+    },
+    {
+      "prompt_id": "p06",
+      "layer": 39,
+      "theta_radians": 0.374885,
+      "theta_degrees": 21.4793
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 1,
+      "theta_radians": 0.293049,
+      "theta_degrees": 16.7905
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 2,
+      "theta_radians": 0.232561,
+      "theta_degrees": 13.3248
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 3,
+      "theta_radians": 0.42941,
+      "theta_degrees": 24.6034
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 4,
+      "theta_radians": 0.358682,
+      "theta_degrees": 20.5509
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 5,
+      "theta_radians": 0.513322,
+      "theta_degrees": 29.4112
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 6,
+      "theta_radians": 0.190026,
+      "theta_degrees": 10.8877
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 7,
+      "theta_radians": 0.16827,
+      "theta_degrees": 9.6411
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 8,
+      "theta_radians": 0.21022,
+      "theta_degrees": 12.0447
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 9,
+      "theta_radians": 0.25767,
+      "theta_degrees": 14.7634
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 10,
+      "theta_radians": 0.297312,
+      "theta_degrees": 17.0347
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 11,
+      "theta_radians": 0.311819,
+      "theta_degrees": 17.8659
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 12,
+      "theta_radians": 0.360984,
+      "theta_degrees": 20.6829
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 13,
+      "theta_radians": 0.405079,
+      "theta_degrees": 23.2093
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 14,
+      "theta_radians": 0.491284,
+      "theta_degrees": 28.1485
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 15,
+      "theta_radians": 0.269366,
+      "theta_degrees": 15.4335
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 16,
+      "theta_radians": 0.316769,
+      "theta_degrees": 18.1496
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 17,
+      "theta_radians": 0.431839,
+      "theta_degrees": 24.7426
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 18,
+      "theta_radians": 0.49213,
+      "theta_degrees": 28.197
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 19,
+      "theta_radians": 0.237354,
+      "theta_degrees": 13.5994
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 20,
+      "theta_radians": 0.385846,
+      "theta_degrees": 22.1074
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 21,
+      "theta_radians": 0.453482,
+      "theta_degrees": 25.9826
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 22,
+      "theta_radians": 0.613011,
+      "theta_degrees": 35.1229
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 23,
+      "theta_radians": 0.514904,
+      "theta_degrees": 29.5018
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 24,
+      "theta_radians": 0.326634,
+      "theta_degrees": 18.7148
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 25,
+      "theta_radians": 0.652481,
+      "theta_degrees": 37.3844
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 26,
+      "theta_radians": 0.507172,
+      "theta_degrees": 29.0588
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 27,
+      "theta_radians": 0.14229,
+      "theta_degrees": 8.1526
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 28,
+      "theta_radians": 0.146847,
+      "theta_degrees": 8.4137
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 29,
+      "theta_radians": 0.439811,
+      "theta_degrees": 25.1993
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 30,
+      "theta_radians": 0.216526,
+      "theta_degrees": 12.406
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 31,
+      "theta_radians": 0.135811,
+      "theta_degrees": 7.7814
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 32,
+      "theta_radians": 0.156615,
+      "theta_degrees": 8.9734
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 33,
+      "theta_radians": 0.573887,
+      "theta_degrees": 32.8813
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 34,
+      "theta_radians": 0.098295,
+      "theta_degrees": 5.6319
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 35,
+      "theta_radians": 0.156128,
+      "theta_degrees": 8.9455
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 36,
+      "theta_radians": 0.512929,
+      "theta_degrees": 29.3886
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 37,
+      "theta_radians": 0.209686,
+      "theta_degrees": 12.0141
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 38,
+      "theta_radians": 0.139425,
+      "theta_degrees": 7.9885
+    },
+    {
+      "prompt_id": "p07",
+      "layer": 39,
+      "theta_radians": 0.346796,
+      "theta_degrees": 19.8699
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 1,
+      "theta_radians": 0.272399,
+      "theta_degrees": 15.6073
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 2,
+      "theta_radians": 0.18807,
+      "theta_degrees": 10.7756
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 3,
+      "theta_radians": 0.30658,
+      "theta_degrees": 17.5658
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 4,
+      "theta_radians": 0.255383,
+      "theta_degrees": 14.6324
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 5,
+      "theta_radians": 0.342125,
+      "theta_degrees": 19.6023
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 6,
+      "theta_radians": 0.123761,
+      "theta_degrees": 7.091
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 7,
+      "theta_radians": 0.088214,
+      "theta_degrees": 5.0543
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 8,
+      "theta_radians": 0.134923,
+      "theta_degrees": 7.7305
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 9,
+      "theta_radians": 0.220157,
+      "theta_degrees": 12.614
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 10,
+      "theta_radians": 0.2277,
+      "theta_degrees": 13.0463
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 11,
+      "theta_radians": 0.335341,
+      "theta_degrees": 19.2136
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 12,
+      "theta_radians": 0.40323,
+      "theta_degrees": 23.1034
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 13,
+      "theta_radians": 0.490211,
+      "theta_degrees": 28.087
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 14,
+      "theta_radians": 0.555544,
+      "theta_degrees": 31.8303
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 15,
+      "theta_radians": 0.314401,
+      "theta_degrees": 18.0138
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 16,
+      "theta_radians": 0.330525,
+      "theta_degrees": 18.9377
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 17,
+      "theta_radians": 0.539793,
+      "theta_degrees": 30.9279
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 18,
+      "theta_radians": 0.488428,
+      "theta_degrees": 27.9849
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 19,
+      "theta_radians": 0.161001,
+      "theta_degrees": 9.2247
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 20,
+      "theta_radians": 0.175439,
+      "theta_degrees": 10.0519
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 21,
+      "theta_radians": 0.401255,
+      "theta_degrees": 22.9902
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 22,
+      "theta_radians": 0.674278,
+      "theta_degrees": 38.6333
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 23,
+      "theta_radians": 0.545311,
+      "theta_degrees": 31.244
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 24,
+      "theta_radians": 0.378906,
+      "theta_degrees": 21.7097
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 25,
+      "theta_radians": 0.669864,
+      "theta_degrees": 38.3804
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 26,
+      "theta_radians": 0.610706,
+      "theta_degrees": 34.9909
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 27,
+      "theta_radians": 0.139262,
+      "theta_degrees": 7.9791
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 28,
+      "theta_radians": 0.175483,
+      "theta_degrees": 10.0545
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 29,
+      "theta_radians": 0.420009,
+      "theta_degrees": 24.0648
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 30,
+      "theta_radians": 0.242106,
+      "theta_degrees": 13.8717
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 31,
+      "theta_radians": 0.167314,
+      "theta_degrees": 9.5864
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 32,
+      "theta_radians": 0.119668,
+      "theta_degrees": 6.8565
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 33,
+      "theta_radians": 0.575347,
+      "theta_degrees": 32.9649
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 34,
+      "theta_radians": 0.139113,
+      "theta_degrees": 7.9706
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 35,
+      "theta_radians": 0.219074,
+      "theta_degrees": 12.552
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 36,
+      "theta_radians": 0.482701,
+      "theta_degrees": 27.6567
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 37,
+      "theta_radians": 0.172534,
+      "theta_degrees": 9.8855
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 38,
+      "theta_radians": 0.160254,
+      "theta_degrees": 9.1819
+    },
+    {
+      "prompt_id": "p08",
+      "layer": 39,
+      "theta_radians": 0.295517,
+      "theta_degrees": 16.9319
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 1,
+      "theta_radians": 0.216732,
+      "theta_degrees": 12.4178
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 2,
+      "theta_radians": 0.184981,
+      "theta_degrees": 10.5986
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 3,
+      "theta_radians": 0.275888,
+      "theta_degrees": 15.8072
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 4,
+      "theta_radians": 0.210514,
+      "theta_degrees": 12.0616
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 5,
+      "theta_radians": 0.286192,
+      "theta_degrees": 16.3976
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 6,
+      "theta_radians": 0.19578,
+      "theta_degrees": 11.2174
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 7,
+      "theta_radians": 0.127866,
+      "theta_degrees": 7.3262
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 8,
+      "theta_radians": 0.126554,
+      "theta_degrees": 7.251
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 9,
+      "theta_radians": 0.237999,
+      "theta_degrees": 13.6363
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 10,
+      "theta_radians": 0.263539,
+      "theta_degrees": 15.0997
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 11,
+      "theta_radians": 0.407781,
+      "theta_degrees": 23.3641
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 12,
+      "theta_radians": 0.348245,
+      "theta_degrees": 19.953
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 13,
+      "theta_radians": 0.471466,
+      "theta_degrees": 27.013
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 14,
+      "theta_radians": 0.525873,
+      "theta_degrees": 30.1303
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 15,
+      "theta_radians": 0.247522,
+      "theta_degrees": 14.182
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 16,
+      "theta_radians": 0.259926,
+      "theta_degrees": 14.8926
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 17,
+      "theta_radians": 0.484696,
+      "theta_degrees": 27.771
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 18,
+      "theta_radians": 0.419294,
+      "theta_degrees": 24.0238
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 19,
+      "theta_radians": 0.156677,
+      "theta_degrees": 8.977
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 20,
+      "theta_radians": 0.256387,
+      "theta_degrees": 14.6899
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 21,
+      "theta_radians": 0.37904,
+      "theta_degrees": 21.7174
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 22,
+      "theta_radians": 0.671534,
+      "theta_degrees": 38.4761
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 23,
+      "theta_radians": 0.547324,
+      "theta_degrees": 31.3594
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 24,
+      "theta_radians": 0.311582,
+      "theta_degrees": 17.8524
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 25,
+      "theta_radians": 0.638258,
+      "theta_degrees": 36.5695
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 26,
+      "theta_radians": 0.588146,
+      "theta_degrees": 33.6983
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 27,
+      "theta_radians": 0.111111,
+      "theta_degrees": 6.3662
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 28,
+      "theta_radians": 0.132271,
+      "theta_degrees": 7.5785
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 29,
+      "theta_radians": 0.481684,
+      "theta_degrees": 27.5985
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 30,
+      "theta_radians": 0.265822,
+      "theta_degrees": 15.2305
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 31,
+      "theta_radians": 0.124722,
+      "theta_degrees": 7.146
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 32,
+      "theta_radians": 0.09979,
+      "theta_degrees": 5.7175
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 33,
+      "theta_radians": 0.561296,
+      "theta_degrees": 32.1599
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 34,
+      "theta_radians": 0.10683,
+      "theta_degrees": 6.1209
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 35,
+      "theta_radians": 0.122886,
+      "theta_degrees": 7.0409
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 36,
+      "theta_radians": 0.445613,
+      "theta_degrees": 25.5317
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 37,
+      "theta_radians": 0.166939,
+      "theta_degrees": 9.5649
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 38,
+      "theta_radians": 0.15551,
+      "theta_degrees": 8.9101
+    },
+    {
+      "prompt_id": "p09",
+      "layer": 39,
+      "theta_radians": 0.249264,
+      "theta_degrees": 14.2818
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 1,
+      "theta_radians": 0.285555,
+      "theta_degrees": 16.3611
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 2,
+      "theta_radians": 0.205416,
+      "theta_degrees": 11.7695
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 3,
+      "theta_radians": 0.281217,
+      "theta_degrees": 16.1125
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 4,
+      "theta_radians": 0.288239,
+      "theta_degrees": 16.5149
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 5,
+      "theta_radians": 0.401718,
+      "theta_degrees": 23.0168
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 6,
+      "theta_radians": 0.182376,
+      "theta_degrees": 10.4494
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 7,
+      "theta_radians": 0.11249,
+      "theta_degrees": 6.4452
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 8,
+      "theta_radians": 0.173502,
+      "theta_degrees": 9.9409
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 9,
+      "theta_radians": 0.252124,
+      "theta_degrees": 14.4456
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 10,
+      "theta_radians": 0.237434,
+      "theta_degrees": 13.6039
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 11,
+      "theta_radians": 0.304813,
+      "theta_degrees": 17.4645
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 12,
+      "theta_radians": 0.356089,
+      "theta_degrees": 20.4024
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 13,
+      "theta_radians": 0.488359,
+      "theta_degrees": 27.9809
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 14,
+      "theta_radians": 0.466359,
+      "theta_degrees": 26.7204
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 15,
+      "theta_radians": 0.285029,
+      "theta_degrees": 16.331
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 16,
+      "theta_radians": 0.307942,
+      "theta_degrees": 17.6438
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 17,
+      "theta_radians": 0.526803,
+      "theta_degrees": 30.1836
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 18,
+      "theta_radians": 0.474106,
+      "theta_degrees": 27.1642
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 19,
+      "theta_radians": 0.184703,
+      "theta_degrees": 10.5827
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 20,
+      "theta_radians": 0.183571,
+      "theta_degrees": 10.5178
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 21,
+      "theta_radians": 0.464117,
+      "theta_degrees": 26.592
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 22,
+      "theta_radians": 0.695008,
+      "theta_degrees": 39.821
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 23,
+      "theta_radians": 0.518818,
+      "theta_degrees": 29.7261
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 24,
+      "theta_radians": 0.283811,
+      "theta_degrees": 16.2611
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 25,
+      "theta_radians": 0.635379,
+      "theta_degrees": 36.4045
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 26,
+      "theta_radians": 0.502089,
+      "theta_degrees": 28.7676
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 27,
+      "theta_radians": 0.161959,
+      "theta_degrees": 9.2796
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 28,
+      "theta_radians": 0.149975,
+      "theta_degrees": 8.5929
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 29,
+      "theta_radians": 0.501561,
+      "theta_degrees": 28.7374
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 30,
+      "theta_radians": 0.124033,
+      "theta_degrees": 7.1066
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 31,
+      "theta_radians": 0.191644,
+      "theta_degrees": 10.9804
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 32,
+      "theta_radians": 0.129781,
+      "theta_degrees": 7.4359
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 33,
+      "theta_radians": 0.607891,
+      "theta_degrees": 34.8296
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 34,
+      "theta_radians": 0.147808,
+      "theta_degrees": 8.4688
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 35,
+      "theta_radians": 0.135617,
+      "theta_degrees": 7.7703
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 36,
+      "theta_radians": 0.628396,
+      "theta_degrees": 36.0044
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 37,
+      "theta_radians": 0.237911,
+      "theta_degrees": 13.6313
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 38,
+      "theta_radians": 0.201887,
+      "theta_degrees": 11.5673
+    },
+    {
+      "prompt_id": "p10",
+      "layer": 39,
+      "theta_radians": 0.302639,
+      "theta_degrees": 17.34
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 1,
+      "theta_radians": 0.299085,
+      "theta_degrees": 17.1363
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 2,
+      "theta_radians": 0.235789,
+      "theta_degrees": 13.5097
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 3,
+      "theta_radians": 0.350901,
+      "theta_degrees": 20.1051
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 4,
+      "theta_radians": 0.317802,
+      "theta_degrees": 18.2087
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 5,
+      "theta_radians": 0.410526,
+      "theta_degrees": 23.5214
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 6,
+      "theta_radians": 0.164632,
+      "theta_degrees": 9.4327
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 7,
+      "theta_radians": 0.117279,
+      "theta_degrees": 6.7196
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 8,
+      "theta_radians": 0.147338,
+      "theta_degrees": 8.4418
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 9,
+      "theta_radians": 0.305086,
+      "theta_degrees": 17.4802
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 10,
+      "theta_radians": 0.273683,
+      "theta_degrees": 15.6809
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 11,
+      "theta_radians": 0.375067,
+      "theta_degrees": 21.4898
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 12,
+      "theta_radians": 0.421113,
+      "theta_degrees": 24.128
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 13,
+      "theta_radians": 0.488741,
+      "theta_degrees": 28.0028
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 14,
+      "theta_radians": 0.597506,
+      "theta_degrees": 34.2346
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 15,
+      "theta_radians": 0.287356,
+      "theta_degrees": 16.4643
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 16,
+      "theta_radians": 0.309148,
+      "theta_degrees": 17.7129
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 17,
+      "theta_radians": 0.509508,
+      "theta_degrees": 29.1927
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 18,
+      "theta_radians": 0.507627,
+      "theta_degrees": 29.0849
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 19,
+      "theta_radians": 0.201086,
+      "theta_degrees": 11.5214
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 20,
+      "theta_radians": 0.249696,
+      "theta_degrees": 14.3065
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 21,
+      "theta_radians": 0.38926,
+      "theta_degrees": 22.3029
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 22,
+      "theta_radians": 0.632886,
+      "theta_degrees": 36.2617
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 23,
+      "theta_radians": 0.581892,
+      "theta_degrees": 33.3399
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 24,
+      "theta_radians": 0.279208,
+      "theta_degrees": 15.9974
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 25,
+      "theta_radians": 0.618582,
+      "theta_degrees": 35.4421
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 26,
+      "theta_radians": 0.701875,
+      "theta_degrees": 40.2144
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 27,
+      "theta_radians": 0.098948,
+      "theta_degrees": 5.6693
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 28,
+      "theta_radians": 0.113708,
+      "theta_degrees": 6.515
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 29,
+      "theta_radians": 0.404594,
+      "theta_degrees": 23.1815
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 30,
+      "theta_radians": 0.16106,
+      "theta_degrees": 9.228
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 31,
+      "theta_radians": 0.146093,
+      "theta_degrees": 8.3705
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 32,
+      "theta_radians": 0.099849,
+      "theta_degrees": 5.7209
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 33,
+      "theta_radians": 0.606418,
+      "theta_degrees": 34.7452
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 34,
+      "theta_radians": 0.095355,
+      "theta_degrees": 5.4634
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 35,
+      "theta_radians": 0.225617,
+      "theta_degrees": 12.9269
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 36,
+      "theta_radians": 0.631145,
+      "theta_degrees": 36.1619
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 37,
+      "theta_radians": 0.167098,
+      "theta_degrees": 9.574
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 38,
+      "theta_radians": 0.125665,
+      "theta_degrees": 7.2001
+    },
+    {
+      "prompt_id": "p11",
+      "layer": 39,
+      "theta_radians": 0.221919,
+      "theta_degrees": 12.715
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 1,
+      "theta_radians": 0.201943,
+      "theta_degrees": 11.5705
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 2,
+      "theta_radians": 0.238888,
+      "theta_degrees": 13.6873
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 3,
+      "theta_radians": 0.339783,
+      "theta_degrees": 19.4681
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 4,
+      "theta_radians": 0.287346,
+      "theta_degrees": 16.4637
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 5,
+      "theta_radians": 0.376789,
+      "theta_degrees": 21.5884
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 6,
+      "theta_radians": 0.149917,
+      "theta_degrees": 8.5896
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 7,
+      "theta_radians": 0.110561,
+      "theta_degrees": 6.3347
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 8,
+      "theta_radians": 0.140144,
+      "theta_degrees": 8.0296
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 9,
+      "theta_radians": 0.221161,
+      "theta_degrees": 12.6716
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 10,
+      "theta_radians": 0.243082,
+      "theta_degrees": 13.9276
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 11,
+      "theta_radians": 0.343744,
+      "theta_degrees": 19.6951
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 12,
+      "theta_radians": 0.347206,
+      "theta_degrees": 19.8934
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 13,
+      "theta_radians": 0.35491,
+      "theta_degrees": 20.3349
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 14,
+      "theta_radians": 0.46401,
+      "theta_degrees": 26.5858
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 15,
+      "theta_radians": 0.195101,
+      "theta_degrees": 11.1785
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 16,
+      "theta_radians": 0.252672,
+      "theta_degrees": 14.477
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 17,
+      "theta_radians": 0.405,
+      "theta_degrees": 23.2048
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 18,
+      "theta_radians": 0.421263,
+      "theta_degrees": 24.1366
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 19,
+      "theta_radians": 0.249725,
+      "theta_degrees": 14.3082
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 20,
+      "theta_radians": 0.213431,
+      "theta_degrees": 12.2287
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 21,
+      "theta_radians": 0.492855,
+      "theta_degrees": 28.2385
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 22,
+      "theta_radians": 0.668837,
+      "theta_degrees": 38.3215
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 23,
+      "theta_radians": 0.548509,
+      "theta_degrees": 31.4273
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 24,
+      "theta_radians": 0.216035,
+      "theta_degrees": 12.3779
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 25,
+      "theta_radians": 0.665303,
+      "theta_degrees": 38.1191
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 26,
+      "theta_radians": 0.664133,
+      "theta_degrees": 38.052
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 27,
+      "theta_radians": 0.114956,
+      "theta_degrees": 6.5865
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 28,
+      "theta_radians": 0.118243,
+      "theta_degrees": 6.7748
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 29,
+      "theta_radians": 0.576273,
+      "theta_degrees": 33.018
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 30,
+      "theta_radians": 0.121806,
+      "theta_degrees": 6.979
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 31,
+      "theta_radians": 0.244056,
+      "theta_degrees": 13.9834
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 32,
+      "theta_radians": 0.084598,
+      "theta_degrees": 4.8471
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 33,
+      "theta_radians": 0.512475,
+      "theta_degrees": 29.3626
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 34,
+      "theta_radians": 0.093722,
+      "theta_degrees": 5.3699
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 35,
+      "theta_radians": 0.130765,
+      "theta_degrees": 7.4923
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 36,
+      "theta_radians": 0.569824,
+      "theta_degrees": 32.6485
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 37,
+      "theta_radians": 0.194147,
+      "theta_degrees": 11.1238
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 38,
+      "theta_radians": 0.151945,
+      "theta_degrees": 8.7058
+    },
+    {
+      "prompt_id": "p12",
+      "layer": 39,
+      "theta_radians": 0.262932,
+      "theta_degrees": 15.0649
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 1,
+      "theta_radians": 0.24777,
+      "theta_degrees": 14.1962
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 2,
+      "theta_radians": 0.239557,
+      "theta_degrees": 13.7256
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 3,
+      "theta_radians": 0.30509,
+      "theta_degrees": 17.4804
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 4,
+      "theta_radians": 0.293693,
+      "theta_degrees": 16.8274
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 5,
+      "theta_radians": 0.302811,
+      "theta_degrees": 17.3498
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 6,
+      "theta_radians": 0.123817,
+      "theta_degrees": 7.0942
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 7,
+      "theta_radians": 0.135353,
+      "theta_degrees": 7.7552
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 8,
+      "theta_radians": 0.158875,
+      "theta_degrees": 9.1028
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 9,
+      "theta_radians": 0.172817,
+      "theta_degrees": 9.9017
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 10,
+      "theta_radians": 0.231222,
+      "theta_degrees": 13.2481
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 11,
+      "theta_radians": 0.25423,
+      "theta_degrees": 14.5663
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 12,
+      "theta_radians": 0.350497,
+      "theta_degrees": 20.082
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 13,
+      "theta_radians": 0.450778,
+      "theta_degrees": 25.8277
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 14,
+      "theta_radians": 0.598621,
+      "theta_degrees": 34.2985
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 15,
+      "theta_radians": 0.267733,
+      "theta_degrees": 15.34
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 16,
+      "theta_radians": 0.390094,
+      "theta_degrees": 22.3507
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 17,
+      "theta_radians": 0.561806,
+      "theta_degrees": 32.1891
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 18,
+      "theta_radians": 0.478245,
+      "theta_degrees": 27.4014
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 19,
+      "theta_radians": 0.174325,
+      "theta_degrees": 9.9881
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 20,
+      "theta_radians": 0.285388,
+      "theta_degrees": 16.3515
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 21,
+      "theta_radians": 0.356543,
+      "theta_degrees": 20.4284
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 22,
+      "theta_radians": 0.606343,
+      "theta_degrees": 34.7409
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 23,
+      "theta_radians": 0.510453,
+      "theta_degrees": 29.2468
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 24,
+      "theta_radians": 0.394692,
+      "theta_degrees": 22.6142
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 25,
+      "theta_radians": 0.697953,
+      "theta_degrees": 39.9898
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 26,
+      "theta_radians": 0.477313,
+      "theta_degrees": 27.348
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 27,
+      "theta_radians": 0.144003,
+      "theta_degrees": 8.2507
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 28,
+      "theta_radians": 0.135126,
+      "theta_degrees": 7.7421
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 29,
+      "theta_radians": 0.453422,
+      "theta_degrees": 25.9792
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 30,
+      "theta_radians": 0.177906,
+      "theta_degrees": 10.1932
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 31,
+      "theta_radians": 0.181114,
+      "theta_degrees": 10.3771
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 32,
+      "theta_radians": 0.138451,
+      "theta_degrees": 7.9327
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 33,
+      "theta_radians": 0.570327,
+      "theta_degrees": 32.6773
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 34,
+      "theta_radians": 0.133381,
+      "theta_degrees": 7.6422
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 35,
+      "theta_radians": 0.150926,
+      "theta_degrees": 8.6475
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 36,
+      "theta_radians": 0.607127,
+      "theta_degrees": 34.7858
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 37,
+      "theta_radians": 0.22852,
+      "theta_degrees": 13.0932
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 38,
+      "theta_radians": 0.180198,
+      "theta_degrees": 10.3246
+    },
+    {
+      "prompt_id": "p13",
+      "layer": 39,
+      "theta_radians": 0.328269,
+      "theta_degrees": 18.8085
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 1,
+      "theta_radians": 0.257847,
+      "theta_degrees": 14.7735
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 2,
+      "theta_radians": 0.163306,
+      "theta_degrees": 9.3568
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 3,
+      "theta_radians": 0.330251,
+      "theta_degrees": 18.922
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 4,
+      "theta_radians": 0.260222,
+      "theta_degrees": 14.9096
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 5,
+      "theta_radians": 0.43177,
+      "theta_degrees": 24.7386
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 6,
+      "theta_radians": 0.205056,
+      "theta_degrees": 11.7488
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 7,
+      "theta_radians": 0.128918,
+      "theta_degrees": 7.3864
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 8,
+      "theta_radians": 0.148826,
+      "theta_degrees": 8.5271
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 9,
+      "theta_radians": 0.2401,
+      "theta_degrees": 13.7567
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 10,
+      "theta_radians": 0.250606,
+      "theta_degrees": 14.3587
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 11,
+      "theta_radians": 0.27219,
+      "theta_degrees": 15.5953
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 12,
+      "theta_radians": 0.382053,
+      "theta_degrees": 21.89
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 13,
+      "theta_radians": 0.46174,
+      "theta_degrees": 26.4558
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 14,
+      "theta_radians": 0.521565,
+      "theta_degrees": 29.8835
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 15,
+      "theta_radians": 0.230752,
+      "theta_degrees": 13.2211
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 16,
+      "theta_radians": 0.289124,
+      "theta_degrees": 16.5656
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 17,
+      "theta_radians": 0.463976,
+      "theta_degrees": 26.5839
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 18,
+      "theta_radians": 0.469821,
+      "theta_degrees": 26.9187
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 19,
+      "theta_radians": 0.183324,
+      "theta_degrees": 10.5037
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 20,
+      "theta_radians": 0.21732,
+      "theta_degrees": 12.4515
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 21,
+      "theta_radians": 0.385944,
+      "theta_degrees": 22.1129
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 22,
+      "theta_radians": 0.679887,
+      "theta_degrees": 38.9547
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 23,
+      "theta_radians": 0.444867,
+      "theta_degrees": 25.489
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 24,
+      "theta_radians": 0.350333,
+      "theta_degrees": 20.0726
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 25,
+      "theta_radians": 0.617323,
+      "theta_degrees": 35.37
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 26,
+      "theta_radians": 0.555126,
+      "theta_degrees": 31.8064
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 27,
+      "theta_radians": 0.126833,
+      "theta_degrees": 7.267
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 28,
+      "theta_radians": 0.156928,
+      "theta_degrees": 8.9913
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 29,
+      "theta_radians": 0.430572,
+      "theta_degrees": 24.6699
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 30,
+      "theta_radians": 0.227208,
+      "theta_degrees": 13.0181
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 31,
+      "theta_radians": 0.145076,
+      "theta_degrees": 8.3122
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 32,
+      "theta_radians": 0.1244,
+      "theta_degrees": 7.1276
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 33,
+      "theta_radians": 0.565139,
+      "theta_degrees": 32.3801
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 34,
+      "theta_radians": 0.095592,
+      "theta_degrees": 5.477
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 35,
+      "theta_radians": 0.131846,
+      "theta_degrees": 7.5542
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 36,
+      "theta_radians": 0.541371,
+      "theta_degrees": 31.0183
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 37,
+      "theta_radians": 0.188039,
+      "theta_degrees": 10.7738
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 38,
+      "theta_radians": 0.177563,
+      "theta_degrees": 10.1736
+    },
+    {
+      "prompt_id": "p14",
+      "layer": 39,
+      "theta_radians": 0.401149,
+      "theta_degrees": 22.9841
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 1,
+      "theta_radians": 0.330323,
+      "theta_degrees": 18.9261
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 2,
+      "theta_radians": 0.217298,
+      "theta_degrees": 12.4503
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 3,
+      "theta_radians": 0.315636,
+      "theta_degrees": 18.0846
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 4,
+      "theta_radians": 0.263261,
+      "theta_degrees": 15.0837
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 5,
+      "theta_radians": 0.337521,
+      "theta_degrees": 19.3385
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 6,
+      "theta_radians": 0.228001,
+      "theta_degrees": 13.0635
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 7,
+      "theta_radians": 0.153326,
+      "theta_degrees": 8.7849
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 8,
+      "theta_radians": 0.159016,
+      "theta_degrees": 9.111
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 9,
+      "theta_radians": 0.239676,
+      "theta_degrees": 13.7324
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 10,
+      "theta_radians": 0.279767,
+      "theta_degrees": 16.0295
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 11,
+      "theta_radians": 0.321249,
+      "theta_degrees": 18.4062
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 12,
+      "theta_radians": 0.395188,
+      "theta_degrees": 22.6426
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 13,
+      "theta_radians": 0.534267,
+      "theta_degrees": 30.6112
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 14,
+      "theta_radians": 0.517973,
+      "theta_degrees": 29.6777
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 15,
+      "theta_radians": 0.268407,
+      "theta_degrees": 15.3786
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 16,
+      "theta_radians": 0.320872,
+      "theta_degrees": 18.3846
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 17,
+      "theta_radians": 0.489716,
+      "theta_degrees": 28.0587
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 18,
+      "theta_radians": 0.441217,
+      "theta_degrees": 25.2799
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 19,
+      "theta_radians": 0.18372,
+      "theta_degrees": 10.5264
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 20,
+      "theta_radians": 0.302712,
+      "theta_degrees": 17.3441
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 21,
+      "theta_radians": 0.38038,
+      "theta_degrees": 21.7942
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 22,
+      "theta_radians": 0.621404,
+      "theta_degrees": 35.6039
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 23,
+      "theta_radians": 0.559852,
+      "theta_degrees": 32.0771
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 24,
+      "theta_radians": 0.389533,
+      "theta_degrees": 22.3186
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 25,
+      "theta_radians": 0.625004,
+      "theta_degrees": 35.8101
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 26,
+      "theta_radians": 0.546394,
+      "theta_degrees": 31.3061
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 27,
+      "theta_radians": 0.104227,
+      "theta_degrees": 5.9718
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 28,
+      "theta_radians": 0.152762,
+      "theta_degrees": 8.7526
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 29,
+      "theta_radians": 0.422634,
+      "theta_degrees": 24.2151
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 30,
+      "theta_radians": 0.22266,
+      "theta_degrees": 12.7575
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 31,
+      "theta_radians": 0.167506,
+      "theta_degrees": 9.5974
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 32,
+      "theta_radians": 0.150438,
+      "theta_degrees": 8.6195
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 33,
+      "theta_radians": 0.528096,
+      "theta_degrees": 30.2577
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 34,
+      "theta_radians": 0.128767,
+      "theta_degrees": 7.3778
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 35,
+      "theta_radians": 0.113854,
+      "theta_degrees": 6.5233
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 36,
+      "theta_radians": 0.357173,
+      "theta_degrees": 20.4645
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 37,
+      "theta_radians": 0.173762,
+      "theta_degrees": 9.9558
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 38,
+      "theta_radians": 0.158254,
+      "theta_degrees": 9.0673
+    },
+    {
+      "prompt_id": "p15",
+      "layer": 39,
+      "theta_radians": 0.281607,
+      "theta_degrees": 16.1349
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 1,
+      "theta_radians": 0.224385,
+      "theta_degrees": 12.8563
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 2,
+      "theta_radians": 0.18982,
+      "theta_degrees": 10.8759
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 3,
+      "theta_radians": 0.281596,
+      "theta_degrees": 16.1343
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 4,
+      "theta_radians": 0.304258,
+      "theta_degrees": 17.4327
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 5,
+      "theta_radians": 0.402413,
+      "theta_degrees": 23.0566
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 6,
+      "theta_radians": 0.145666,
+      "theta_degrees": 8.3461
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 7,
+      "theta_radians": 0.103403,
+      "theta_degrees": 5.9246
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 8,
+      "theta_radians": 0.449116,
+      "theta_degrees": 25.7325
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 9,
+      "theta_radians": 0.21404,
+      "theta_degrees": 12.2636
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 10,
+      "theta_radians": 0.243098,
+      "theta_degrees": 13.9285
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 11,
+      "theta_radians": 0.277883,
+      "theta_degrees": 15.9215
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 12,
+      "theta_radians": 0.347407,
+      "theta_degrees": 19.905
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 13,
+      "theta_radians": 0.413632,
+      "theta_degrees": 23.6994
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 14,
+      "theta_radians": 0.482931,
+      "theta_degrees": 27.6699
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 15,
+      "theta_radians": 0.350933,
+      "theta_degrees": 20.107
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 16,
+      "theta_radians": 0.337578,
+      "theta_degrees": 19.3418
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 17,
+      "theta_radians": 0.453749,
+      "theta_degrees": 25.9979
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 18,
+      "theta_radians": 0.501728,
+      "theta_degrees": 28.7469
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 19,
+      "theta_radians": 0.363017,
+      "theta_degrees": 20.7994
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 20,
+      "theta_radians": 0.400524,
+      "theta_degrees": 22.9483
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 21,
+      "theta_radians": 0.621049,
+      "theta_degrees": 35.5835
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 22,
+      "theta_radians": 0.580997,
+      "theta_degrees": 33.2887
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 23,
+      "theta_radians": 0.470738,
+      "theta_degrees": 26.9713
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 24,
+      "theta_radians": 0.303819,
+      "theta_degrees": 17.4075
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 25,
+      "theta_radians": 0.667338,
+      "theta_degrees": 38.2356
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 26,
+      "theta_radians": 0.612257,
+      "theta_degrees": 35.0797
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 27,
+      "theta_radians": 0.114723,
+      "theta_degrees": 6.5732
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 28,
+      "theta_radians": 0.135088,
+      "theta_degrees": 7.74
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 29,
+      "theta_radians": 0.45291,
+      "theta_degrees": 25.9498
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 30,
+      "theta_radians": 0.113152,
+      "theta_degrees": 6.4831
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 31,
+      "theta_radians": 0.226979,
+      "theta_degrees": 13.0049
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 32,
+      "theta_radians": 0.103356,
+      "theta_degrees": 5.9219
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 33,
+      "theta_radians": 0.586861,
+      "theta_degrees": 33.6247
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 34,
+      "theta_radians": 0.102221,
+      "theta_degrees": 5.8569
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 35,
+      "theta_radians": 0.178127,
+      "theta_degrees": 10.2059
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 36,
+      "theta_radians": 0.681344,
+      "theta_degrees": 39.0382
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 37,
+      "theta_radians": 0.249028,
+      "theta_degrees": 14.2682
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 38,
+      "theta_radians": 0.180875,
+      "theta_degrees": 10.3634
+    },
+    {
+      "prompt_id": "p16",
+      "layer": 39,
+      "theta_radians": 0.267589,
+      "theta_degrees": 15.3317
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 1,
+      "theta_radians": 0.238431,
+      "theta_degrees": 13.6611
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 2,
+      "theta_radians": 0.147013,
+      "theta_degrees": 8.4232
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 3,
+      "theta_radians": 0.236013,
+      "theta_degrees": 13.5225
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 4,
+      "theta_radians": 0.195576,
+      "theta_degrees": 11.2057
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 5,
+      "theta_radians": 0.342165,
+      "theta_degrees": 19.6046
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 6,
+      "theta_radians": 0.11881,
+      "theta_degrees": 6.8073
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 7,
+      "theta_radians": 0.082429,
+      "theta_degrees": 4.7228
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 8,
+      "theta_radians": 0.12933,
+      "theta_degrees": 7.4101
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 9,
+      "theta_radians": 0.226349,
+      "theta_degrees": 12.9688
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 10,
+      "theta_radians": 0.27615,
+      "theta_degrees": 15.8222
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 11,
+      "theta_radians": 0.283801,
+      "theta_degrees": 16.2606
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 12,
+      "theta_radians": 0.435796,
+      "theta_degrees": 24.9693
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 13,
+      "theta_radians": 0.620988,
+      "theta_degrees": 35.58
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 14,
+      "theta_radians": 0.527691,
+      "theta_degrees": 30.2344
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 15,
+      "theta_radians": 0.297888,
+      "theta_degrees": 17.0677
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 16,
+      "theta_radians": 0.347816,
+      "theta_degrees": 19.9284
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 17,
+      "theta_radians": 0.533594,
+      "theta_degrees": 30.5727
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 18,
+      "theta_radians": 0.532243,
+      "theta_degrees": 30.4953
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 19,
+      "theta_radians": 0.184064,
+      "theta_degrees": 10.5461
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 20,
+      "theta_radians": 0.201111,
+      "theta_degrees": 11.5228
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 21,
+      "theta_radians": 0.422668,
+      "theta_degrees": 24.2171
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 22,
+      "theta_radians": 0.669879,
+      "theta_degrees": 38.3813
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 23,
+      "theta_radians": 0.606475,
+      "theta_degrees": 34.7485
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 24,
+      "theta_radians": 0.293567,
+      "theta_degrees": 16.8202
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 25,
+      "theta_radians": 0.707572,
+      "theta_degrees": 40.5409
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 26,
+      "theta_radians": 0.474135,
+      "theta_degrees": 27.166
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 27,
+      "theta_radians": 0.113959,
+      "theta_degrees": 6.5294
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 28,
+      "theta_radians": 0.135976,
+      "theta_degrees": 7.7908
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 29,
+      "theta_radians": 0.488889,
+      "theta_degrees": 28.0113
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 30,
+      "theta_radians": 0.193853,
+      "theta_degrees": 11.107
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 31,
+      "theta_radians": 0.18291,
+      "theta_degrees": 10.48
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 32,
+      "theta_radians": 0.120034,
+      "theta_degrees": 6.8775
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 33,
+      "theta_radians": 0.587408,
+      "theta_degrees": 33.656
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 34,
+      "theta_radians": 0.087057,
+      "theta_degrees": 4.988
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 35,
+      "theta_radians": 0.153167,
+      "theta_degrees": 8.7758
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 36,
+      "theta_radians": 0.50488,
+      "theta_degrees": 28.9275
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 37,
+      "theta_radians": 0.186987,
+      "theta_degrees": 10.7136
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 38,
+      "theta_radians": 0.1334,
+      "theta_degrees": 7.6432
+    },
+    {
+      "prompt_id": "p17",
+      "layer": 39,
+      "theta_radians": 0.324108,
+      "theta_degrees": 18.57
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 1,
+      "theta_radians": 0.258675,
+      "theta_degrees": 14.821
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 2,
+      "theta_radians": 0.200806,
+      "theta_degrees": 11.5053
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 3,
+      "theta_radians": 0.300205,
+      "theta_degrees": 17.2005
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 4,
+      "theta_radians": 0.265906,
+      "theta_degrees": 15.2353
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 5,
+      "theta_radians": 0.34721,
+      "theta_degrees": 19.8936
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 6,
+      "theta_radians": 0.137437,
+      "theta_degrees": 7.8746
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 7,
+      "theta_radians": 0.123771,
+      "theta_degrees": 7.0915
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 8,
+      "theta_radians": 0.136042,
+      "theta_degrees": 7.7947
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 9,
+      "theta_radians": 0.200072,
+      "theta_degrees": 11.4633
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 10,
+      "theta_radians": 0.215035,
+      "theta_degrees": 12.3206
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 11,
+      "theta_radians": 0.294661,
+      "theta_degrees": 16.8829
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 12,
+      "theta_radians": 0.328116,
+      "theta_degrees": 18.7996
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 13,
+      "theta_radians": 0.482121,
+      "theta_degrees": 27.6235
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 14,
+      "theta_radians": 0.52963,
+      "theta_degrees": 30.3456
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 15,
+      "theta_radians": 0.270968,
+      "theta_degrees": 15.5253
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 16,
+      "theta_radians": 0.289429,
+      "theta_degrees": 16.5831
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 17,
+      "theta_radians": 0.494731,
+      "theta_degrees": 28.346
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 18,
+      "theta_radians": 0.44887,
+      "theta_degrees": 25.7183
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 19,
+      "theta_radians": 0.187506,
+      "theta_degrees": 10.7433
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 20,
+      "theta_radians": 0.269101,
+      "theta_degrees": 15.4184
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 21,
+      "theta_radians": 0.497087,
+      "theta_degrees": 28.481
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 22,
+      "theta_radians": 0.78015,
+      "theta_degrees": 44.6993
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 23,
+      "theta_radians": 0.515108,
+      "theta_degrees": 29.5135
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 24,
+      "theta_radians": 0.362735,
+      "theta_degrees": 20.7832
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 25,
+      "theta_radians": 0.638862,
+      "theta_degrees": 36.6041
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 26,
+      "theta_radians": 0.591346,
+      "theta_degrees": 33.8816
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 27,
+      "theta_radians": 0.104814,
+      "theta_degrees": 6.0054
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 28,
+      "theta_radians": 0.164677,
+      "theta_degrees": 9.4353
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 29,
+      "theta_radians": 0.451818,
+      "theta_degrees": 25.8873
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 30,
+      "theta_radians": 0.123206,
+      "theta_degrees": 7.0592
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 31,
+      "theta_radians": 0.127454,
+      "theta_degrees": 7.3026
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 32,
+      "theta_radians": 0.141684,
+      "theta_degrees": 8.1179
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 33,
+      "theta_radians": 0.597263,
+      "theta_degrees": 34.2206
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 34,
+      "theta_radians": 0.144795,
+      "theta_degrees": 8.2961
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 35,
+      "theta_radians": 0.148631,
+      "theta_degrees": 8.5159
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 36,
+      "theta_radians": 0.515774,
+      "theta_degrees": 29.5517
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 37,
+      "theta_radians": 0.214799,
+      "theta_degrees": 12.3071
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 38,
+      "theta_radians": 0.200139,
+      "theta_degrees": 11.4671
+    },
+    {
+      "prompt_id": "p18",
+      "layer": 39,
+      "theta_radians": 0.255015,
+      "theta_degrees": 14.6113
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 1,
+      "theta_radians": 0.233727,
+      "theta_degrees": 13.3916
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 2,
+      "theta_radians": 0.205,
+      "theta_degrees": 11.7456
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 3,
+      "theta_radians": 0.352267,
+      "theta_degrees": 20.1834
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 4,
+      "theta_radians": 0.249976,
+      "theta_degrees": 14.3226
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 5,
+      "theta_radians": 0.396721,
+      "theta_degrees": 22.7304
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 6,
+      "theta_radians": 0.148599,
+      "theta_degrees": 8.5141
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 7,
+      "theta_radians": 0.153145,
+      "theta_degrees": 8.7746
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 8,
+      "theta_radians": 0.156766,
+      "theta_degrees": 8.982
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 9,
+      "theta_radians": 0.203819,
+      "theta_degrees": 11.678
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 10,
+      "theta_radians": 0.271911,
+      "theta_degrees": 15.5793
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 11,
+      "theta_radians": 0.273202,
+      "theta_degrees": 15.6533
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 12,
+      "theta_radians": 0.363468,
+      "theta_degrees": 20.8252
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 13,
+      "theta_radians": 0.447104,
+      "theta_degrees": 25.6172
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 14,
+      "theta_radians": 0.574747,
+      "theta_degrees": 32.9306
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 15,
+      "theta_radians": 0.230593,
+      "theta_degrees": 13.212
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 16,
+      "theta_radians": 0.352294,
+      "theta_degrees": 20.185
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 17,
+      "theta_radians": 0.433631,
+      "theta_degrees": 24.8452
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 18,
+      "theta_radians": 0.443952,
+      "theta_degrees": 25.4366
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 19,
+      "theta_radians": 0.192485,
+      "theta_degrees": 11.0286
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 20,
+      "theta_radians": 0.266699,
+      "theta_degrees": 15.2807
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 21,
+      "theta_radians": 0.317645,
+      "theta_degrees": 18.1997
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 22,
+      "theta_radians": 0.66576,
+      "theta_degrees": 38.1452
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 23,
+      "theta_radians": 0.491537,
+      "theta_degrees": 28.163
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 24,
+      "theta_radians": 0.246312,
+      "theta_degrees": 14.1126
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 25,
+      "theta_radians": 0.602487,
+      "theta_degrees": 34.52
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 26,
+      "theta_radians": 0.455155,
+      "theta_degrees": 26.0785
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 27,
+      "theta_radians": 0.107045,
+      "theta_degrees": 6.1332
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 28,
+      "theta_radians": 0.168988,
+      "theta_degrees": 9.6823
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 29,
+      "theta_radians": 0.468049,
+      "theta_degrees": 26.8172
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 30,
+      "theta_radians": 0.187253,
+      "theta_degrees": 10.7288
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 31,
+      "theta_radians": 0.130637,
+      "theta_degrees": 7.485
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 32,
+      "theta_radians": 0.12721,
+      "theta_degrees": 7.2886
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 33,
+      "theta_radians": 0.602736,
+      "theta_degrees": 34.5343
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 34,
+      "theta_radians": 0.097475,
+      "theta_degrees": 5.5849
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 35,
+      "theta_radians": 0.194795,
+      "theta_degrees": 11.1609
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 36,
+      "theta_radians": 0.569854,
+      "theta_degrees": 32.6502
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 37,
+      "theta_radians": 0.288009,
+      "theta_degrees": 16.5017
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 38,
+      "theta_radians": 0.202313,
+      "theta_degrees": 11.5917
+    },
+    {
+      "prompt_id": "p19",
+      "layer": 39,
+      "theta_radians": 0.379384,
+      "theta_degrees": 21.7371
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 1,
+      "theta_radians": 0.242824,
+      "theta_degrees": 13.9128
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 2,
+      "theta_radians": 0.220586,
+      "theta_degrees": 12.6386
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 3,
+      "theta_radians": 0.31329,
+      "theta_degrees": 17.9502
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 4,
+      "theta_radians": 0.265276,
+      "theta_degrees": 15.1992
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 5,
+      "theta_radians": 0.312234,
+      "theta_degrees": 17.8897
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 6,
+      "theta_radians": 0.19014,
+      "theta_degrees": 10.8942
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 7,
+      "theta_radians": 0.177452,
+      "theta_degrees": 10.1672
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 8,
+      "theta_radians": 0.159462,
+      "theta_degrees": 9.1365
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 9,
+      "theta_radians": 0.218922,
+      "theta_degrees": 12.5433
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 10,
+      "theta_radians": 0.252496,
+      "theta_degrees": 14.4669
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 11,
+      "theta_radians": 0.266377,
+      "theta_degrees": 15.2623
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 12,
+      "theta_radians": 0.352421,
+      "theta_degrees": 20.1922
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 13,
+      "theta_radians": 0.445694,
+      "theta_degrees": 25.5364
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 14,
+      "theta_radians": 0.492731,
+      "theta_degrees": 28.2314
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 15,
+      "theta_radians": 0.234151,
+      "theta_degrees": 13.4159
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 16,
+      "theta_radians": 0.337434,
+      "theta_degrees": 19.3335
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 17,
+      "theta_radians": 0.48789,
+      "theta_degrees": 27.9541
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 18,
+      "theta_radians": 0.477659,
+      "theta_degrees": 27.3678
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 19,
+      "theta_radians": 0.254343,
+      "theta_degrees": 14.5728
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 20,
+      "theta_radians": 0.291444,
+      "theta_degrees": 16.6985
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 21,
+      "theta_radians": 0.42753,
+      "theta_degrees": 24.4956
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 22,
+      "theta_radians": 0.648357,
+      "theta_degrees": 37.1481
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 23,
+      "theta_radians": 0.485206,
+      "theta_degrees": 27.8003
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 24,
+      "theta_radians": 0.322453,
+      "theta_degrees": 18.4752
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 25,
+      "theta_radians": 0.63588,
+      "theta_degrees": 36.4332
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 26,
+      "theta_radians": 0.665028,
+      "theta_degrees": 38.1033
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 27,
+      "theta_radians": 0.112264,
+      "theta_degrees": 6.4323
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 28,
+      "theta_radians": 0.125097,
+      "theta_degrees": 7.1675
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 29,
+      "theta_radians": 0.455855,
+      "theta_degrees": 26.1186
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 30,
+      "theta_radians": 0.120462,
+      "theta_degrees": 6.9019
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 31,
+      "theta_radians": 0.17489,
+      "theta_degrees": 10.0205
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 32,
+      "theta_radians": 0.251721,
+      "theta_degrees": 14.4226
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 33,
+      "theta_radians": 0.558476,
+      "theta_degrees": 31.9983
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 34,
+      "theta_radians": 0.164969,
+      "theta_degrees": 9.452
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 35,
+      "theta_radians": 0.241171,
+      "theta_degrees": 13.8181
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 36,
+      "theta_radians": 0.634017,
+      "theta_degrees": 36.3265
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 37,
+      "theta_radians": 0.259498,
+      "theta_degrees": 14.8681
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 38,
+      "theta_radians": 0.136283,
+      "theta_degrees": 7.8084
+    },
+    {
+      "prompt_id": "p20",
+      "layer": 39,
+      "theta_radians": 0.310226,
+      "theta_degrees": 17.7746
+    }
+  ],
+  "summary": [
+    {
+      "layer": 1,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.25250005,
+        "std": 0.03041447822250942,
+        "min": 0.201943,
+        "max": 0.330323
+      },
+      "theta_degrees": {
+        "mean": 14.46718,
+        "std": 1.7426213609387442,
+        "min": 11.5705,
+        "max": 18.9261
+      }
+    },
+    {
+      "layer": 2,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.20343745,
+        "std": 0.029470019992315917,
+        "min": 0.137929,
+        "max": 0.239557
+      },
+      "theta_degrees": {
+        "mean": 11.65611,
+        "std": 1.688500573260193,
+        "min": 7.9028,
+        "max": 13.7256
+      }
+    },
+    {
+      "layer": 3,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.31179840000000003,
+        "std": 0.041431226552444717,
+        "min": 0.236013,
+        "max": 0.42941
+      },
+      "theta_degrees": {
+        "mean": 17.864725,
+        "std": 2.3738424768452937,
+        "min": 13.5225,
+        "max": 24.6034
+      }
+    },
+    {
+      "layer": 4,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.3052664,
+        "std": 0.12561639729167526,
+        "min": 0.195576,
+        "max": 0.793108
+      },
+      "theta_degrees": {
+        "mean": 17.490485,
+        "std": 7.197294551237639,
+        "min": 11.2057,
+        "max": 45.4418
+      }
+    },
+    {
+      "layer": 5,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.357535,
+        "std": 0.05533953478572077,
+        "min": 0.275688,
+        "max": 0.513322
+      },
+      "theta_degrees": {
+        "mean": 20.485245,
+        "std": 3.1707235985615334,
+        "min": 15.7958,
+        "max": 29.4112
+      }
+    },
+    {
+      "layer": 6,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.16980125000000001,
+        "std": 0.037009510719374555,
+        "min": 0.11881,
+        "max": 0.228001
+      },
+      "theta_degrees": {
+        "mean": 9.728905,
+        "std": 2.120490237061939,
+        "min": 6.8073,
+        "max": 13.0635
+      }
+    },
+    {
+      "layer": 7,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.12921925,
+        "std": 0.030164694287983428,
+        "min": 0.080326,
+        "max": 0.177452
+      },
+      "theta_degrees": {
+        "mean": 7.40371,
+        "std": 1.7283030283778362,
+        "min": 4.6023,
+        "max": 10.1672
+      }
+    },
+    {
+      "layer": 8,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.16965795,
+        "std": 0.07080779850163045,
+        "min": 0.108491,
+        "max": 0.449116
+      },
+      "theta_degrees": {
+        "mean": 9.72068,
+        "std": 4.056998748286719,
+        "min": 6.2161,
+        "max": 25.7325
+      }
+    },
+    {
+      "layer": 9,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.23294875,
+        "std": 0.029357153998429416,
+        "min": 0.172817,
+        "max": 0.305086
+      },
+      "theta_degrees": {
+        "mean": 13.346975,
+        "std": 1.6820505446849685,
+        "min": 9.9017,
+        "max": 17.4802
+      }
+    },
+    {
+      "layer": 10,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.25506875,
+        "std": 0.02478002881329035,
+        "min": 0.215035,
+        "max": 0.297312
+      },
+      "theta_degrees": {
+        "mean": 14.614355,
+        "std": 1.4197876163268222,
+        "min": 12.3206,
+        "max": 17.0347
+      }
+    },
+    {
+      "layer": 11,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.31395795,
+        "std": 0.04222342090413211,
+        "min": 0.25423,
+        "max": 0.407781
+      },
+      "theta_degrees": {
+        "mean": 17.988465,
+        "std": 2.419230810665861,
+        "min": 14.5663,
+        "max": 23.3641
+      }
+    },
+    {
+      "layer": 12,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.371542,
+        "std": 0.02850218804583255,
+        "min": 0.328116,
+        "max": 0.435796
+      },
+      "theta_degrees": {
+        "mean": 21.287795,
+        "std": 1.6330610645272883,
+        "min": 18.7996,
+        "max": 24.9693
+      }
+    },
+    {
+      "layer": 13,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.48726265,
+        "std": 0.09861076680782631,
+        "min": 0.35491,
+        "max": 0.850679
+      },
+      "theta_degrees": {
+        "mean": 27.9181,
+        "std": 5.649970180098298,
+        "min": 20.3349,
+        "max": 48.7403
+      }
+    },
+    {
+      "layer": 14,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.5144691,
+        "std": 0.04201573859031875,
+        "min": 0.432009,
+        "max": 0.598621
+      },
+      "theta_degrees": {
+        "mean": 29.47691,
+        "std": 2.4073315056094784,
+        "min": 24.7523,
+        "max": 34.2985
+      }
+    },
+    {
+      "layer": 15,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.2634806,
+        "std": 0.03391029824758254,
+        "min": 0.195101,
+        "max": 0.350933
+      },
+      "theta_degrees": {
+        "mean": 15.09633,
+        "std": 1.9429104537008388,
+        "min": 11.1785,
+        "max": 20.107
+      }
+    },
+    {
+      "layer": 16,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.30606045,
+        "std": 0.03505979555769685,
+        "min": 0.252672,
+        "max": 0.390094
+      },
+      "theta_degrees": {
+        "mean": 17.535975,
+        "std": 2.0087822542214475,
+        "min": 14.477,
+        "max": 22.3507
+      }
+    },
+    {
+      "layer": 17,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.47999395,
+        "std": 0.041073551618377245,
+        "min": 0.405,
+        "max": 0.561806
+      },
+      "theta_degrees": {
+        "mean": 27.501640000000002,
+        "std": 2.353344007449825,
+        "min": 23.2048,
+        "max": 32.1891
+      }
+    },
+    {
+      "layer": 18,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.45933985,
+        "std": 0.03399762409680271,
+        "min": 0.39337,
+        "max": 0.532243
+      },
+      "theta_degrees": {
+        "mean": 26.318224999999998,
+        "std": 1.9479288595518574,
+        "min": 22.5384,
+        "max": 30.4953
+      }
+    },
+    {
+      "layer": 19,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.19904505,
+        "std": 0.05065157768369609,
+        "min": 0.132862,
+        "max": 0.363017
+      },
+      "theta_degrees": {
+        "mean": 11.40446,
+        "std": 2.9021305090226384,
+        "min": 7.6124,
+        "max": 20.7994
+      }
+    },
+    {
+      "layer": 20,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.25730580000000003,
+        "std": 0.06229701173940849,
+        "min": 0.157093,
+        "max": 0.400524
+      },
+      "theta_degrees": {
+        "mean": 14.74253,
+        "std": 3.5693554334221185,
+        "min": 9.0008,
+        "max": 22.9483
+      }
+    },
+    {
+      "layer": 21,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.4164998,
+        "std": 0.06781188910921152,
+        "min": 0.317645,
+        "max": 0.621049
+      },
+      "theta_degrees": {
+        "mean": 23.863675,
+        "std": 3.885340746816809,
+        "min": 18.1997,
+        "max": 35.5835
+      }
+    },
+    {
+      "layer": 22,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.67134935,
+        "std": 0.06332411599404686,
+        "min": 0.580997,
+        "max": 0.861772
+      },
+      "theta_degrees": {
+        "mean": 38.46549,
+        "std": 3.628204999569346,
+        "min": 33.2887,
+        "max": 49.3759
+      }
+    },
+    {
+      "layer": 23,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.53966865,
+        "std": 0.059390493867516374,
+        "min": 0.444867,
+        "max": 0.701817
+      },
+      "theta_degrees": {
+        "mean": 30.920735,
+        "std": 3.4028185048978155,
+        "min": 25.489,
+        "max": 40.2111
+      }
+    },
+    {
+      "layer": 24,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.3064988,
+        "std": 0.05855167570411628,
+        "min": 0.172531,
+        "max": 0.394692
+      },
+      "theta_degrees": {
+        "mean": 17.56109,
+        "std": 3.354764506176253,
+        "min": 9.8853,
+        "max": 22.6142
+      }
+    },
+    {
+      "layer": 25,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.6329395,
+        "std": 0.037368620355185705,
+        "min": 0.567189,
+        "max": 0.707572
+      },
+      "theta_degrees": {
+        "mean": 36.26476,
+        "std": 2.141069792510277,
+        "min": 32.4975,
+        "max": 40.5409
+      }
+    },
+    {
+      "layer": 26,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.58353635,
+        "std": 0.08279074014904989,
+        "min": 0.455155,
+        "max": 0.719174
+      },
+      "theta_degrees": {
+        "mean": 33.434165,
+        "std": 4.74355298803281,
+        "min": 26.0785,
+        "max": 41.2056
+      }
+    },
+    {
+      "layer": 27,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.11572285,
+        "std": 0.01833354816524886,
+        "min": 0.080562,
+        "max": 0.161959
+      },
+      "theta_degrees": {
+        "mean": 6.63043,
+        "std": 1.0504342688145698,
+        "min": 4.6158,
+        "max": 9.2796
+      }
+    },
+    {
+      "layer": 28,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.1372367,
+        "std": 0.021281350845517303,
+        "min": 0.08829,
+        "max": 0.175483
+      },
+      "theta_degrees": {
+        "mean": 7.863075,
+        "std": 1.2193318895505851,
+        "min": 5.0587,
+        "max": 10.0545
+      }
+    },
+    {
+      "layer": 29,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.47359715,
+        "std": 0.052335443960355395,
+        "min": 0.404594,
+        "max": 0.606933
+      },
+      "theta_degrees": {
+        "mean": 27.13512,
+        "std": 2.9986041920533633,
+        "min": 23.1815,
+        "max": 34.7747
+      }
+    },
+    {
+      "layer": 30,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.16352155,
+        "std": 0.04925247315361433,
+        "min": 0.090346,
+        "max": 0.265822
+      },
+      "theta_degrees": {
+        "mean": 9.3691,
+        "std": 2.8219643784073534,
+        "min": 5.1765,
+        "max": 15.2305
+      }
+    },
+    {
+      "layer": 31,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.16597905,
+        "std": 0.03584080274557896,
+        "min": 0.124722,
+        "max": 0.244056
+      },
+      "theta_degrees": {
+        "mean": 9.5099,
+        "std": 2.0535282235703507,
+        "min": 7.146,
+        "max": 13.9834
+      }
+    },
+    {
+      "layer": 32,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.13628175,
+        "std": 0.04122419571668439,
+        "min": 0.084598,
+        "max": 0.251721
+      },
+      "theta_degrees": {
+        "mean": 7.808385,
+        "std": 2.361979596921828,
+        "min": 4.8471,
+        "max": 14.4226
+      }
+    },
+    {
+      "layer": 33,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.5716457,
+        "std": 0.03132347985313892,
+        "min": 0.490659,
+        "max": 0.611631
+      },
+      "theta_degrees": {
+        "mean": 32.75289,
+        "std": 1.7947095332950118,
+        "min": 28.1127,
+        "max": 35.0439
+      }
+    },
+    {
+      "layer": 34,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.1205301,
+        "std": 0.024645127136819562,
+        "min": 0.087057,
+        "max": 0.164969
+      },
+      "theta_degrees": {
+        "mean": 6.905865,
+        "std": 1.4120603203386883,
+        "min": 4.988,
+        "max": 9.452
+      }
+    },
+    {
+      "layer": 35,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.16220199999999999,
+        "std": 0.03932323931214213,
+        "min": 0.113854,
+        "max": 0.241171
+      },
+      "theta_degrees": {
+        "mean": 9.29349,
+        "std": 2.2530584308668073,
+        "min": 6.5233,
+        "max": 13.8181
+      }
+    },
+    {
+      "layer": 36,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.5463224,
+        "std": 0.09016233555005104,
+        "min": 0.357173,
+        "max": 0.681344
+      },
+      "theta_degrees": {
+        "mean": 31.30196,
+        "std": 5.165925709725218,
+        "min": 20.4645,
+        "max": 39.0382
+      }
+    },
+    {
+      "layer": 37,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.21464185,
+        "std": 0.03392510008426652,
+        "min": 0.166939,
+        "max": 0.288009
+      },
+      "theta_degrees": {
+        "mean": 12.298065,
+        "std": 1.943764277445956,
+        "min": 9.5649,
+        "max": 16.5017
+      }
+    },
+    {
+      "layer": 38,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.17130975,
+        "std": 0.032779016906971145,
+        "min": 0.125665,
+        "max": 0.256973
+      },
+      "theta_degrees": {
+        "mean": 9.815335,
+        "std": 1.878098099215001,
+        "min": 7.2001,
+        "max": 14.7235
+      }
+    },
+    {
+      "layer": 39,
+      "n": 20,
+      "theta_radians": {
+        "mean": 0.2985947,
+        "std": 0.05003496870399741,
+        "min": 0.221919,
+        "max": 0.401149
+      },
+      "theta_degrees": {
+        "mean": 17.10821,
+        "std": 2.8667880005155597,
+        "min": 12.715,
+        "max": 22.9841
+      }
+    }
+  ]
+}
