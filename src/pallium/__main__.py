@@ -6,6 +6,7 @@ Usage:
 """
 
 import argparse
+import math
 import sys
 
 import numpy as np
@@ -43,5 +44,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    import math
     main()
