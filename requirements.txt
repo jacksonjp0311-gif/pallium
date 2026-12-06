@@ -1,0 +1,4 @@
+numpy>=1.26
+# Bug2Eval is expected as a sibling checkout or pip install from
+# https://github.com/jacksonjp0311-gif/bug2eval
+# Use it to capture any failed bearing or control violation as a regression.
