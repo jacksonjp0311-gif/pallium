@@ -115,3 +115,40 @@ We recovered the highest-confidence accepted input direction at each agreement l
 All 200 amplification checks and 100 ablation checks met the frozen tolerances after float32 readback. The maximum absolute error in the 4× ratio was 4.42e-08. The largest remaining ablated projection was 9.72e-09 of the original local update norm. The [raw comparison](edit_test_v3.json) includes per-prompt token IDs, direction provenance and site-level checks.
 
 **The HOLD remains until the preregistered criterion is met on held-out prompts.** This test measures token change. It does not establish correctness or satisfy the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Effect Ranking Test — Open
+
+**2026-12-07 · The effect-ranked layers outperformed both controls.** The [preregistration](docs/PRE_REG_EFFECT_RANKING.md) required strictly more next-token changes than each control on 20 fresh test prompts. A change is a different unique top token ID from the unmodified reference, including whitespace.
+
+| Test condition | Zero-based layers in application order | Changed | Unchanged |
+| --- | --- | ---: | ---: |
+| Effect ranking | 19, 21, 33, 36, 39 | 20/20 | 0/20 |
+| Dual-ranking agreement | 3, 4, 5, 9, 10 | 2/20 | 18/20 |
+| Random placement | 1, 8, 20, 30, 35 | 5/20 | 15/20 |
+
+The effect-ranked layers changed **18 more predictions** than the dual-ranking layers and **15 more** than the random layers. Of the 20 new top tokens, 18 were a single space (ID 220), one was a newline (ID 198) and one was ` numbers` (ID 4947, with a leading space). On 18 prompts both the original and new top tokens consisted entirely of whitespace.
+
+Each test condition and the reference ran in a separate process. Each intervention paired the five V3 directions in source order with ascending destination layers and multiplied each local update norm by four.
+
+### Single-layer ranking
+
+The [selection commit](https://github.com/jacksonjp0311-gif/pallium/commit/f1fda5c765d30b06b3c40752ac1cfd3718f79e8b) froze the top five in rank order before any test prefill. They were **39 (38/40), 36 (36/40), 33 (19/40), 19 (18/40), 21 (16/40)**. Layers 21 and 37 tied for fifth at 16/40. The lower-index rule selected 21. The random draw excluded both fixed sets.
+
+Each block was tested alone on the same 40 ranking prompts with eight prompts per recovered direction. The 40 ranking prompts, 20 test prompts and prior edit prompts were disjoint. Counts below are out of 40.
+
+| Layer | Changes | Layer | Changes | Layer | Changes | Layer | Changes |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 2 | 10 | 11 | 20 | 4 | 30 | 6 |
+| 1 | 2 | 11 | 11 | 21 | 16 | 31 | 4 |
+| 2 | 2 | 12 | 10 | 22 | 15 | 32 | 7 |
+| 3 | 2 | 13 | 13 | 23 | 3 | 33 | 19 |
+| 4 | 3 | 14 | 2 | 24 | 12 | 34 | 4 |
+| 5 | 7 | 15 | 14 | 25 | 15 | 35 | 2 |
+| 6 | 5 | 16 | 5 | 26 | 13 | 36 | 36 |
+| 7 | 5 | 17 | 10 | 27 | 3 | 37 | 16 |
+| 8 | 5 | 18 | 14 | 28 | 10 | 38 | 8 |
+| 9 | 4 | 19 | 18 | 29 | 8 | 39 | 38 |
+
+Both independent scorers agreed on all 1,640 ranking token IDs and 1,600 change decisions, all 80 test token IDs and 60 change decisions, the full ranking and the strict comparison. The [raw comparison](effect_ranking_test.json) includes prompt-level predictions, both scorers’ decisions, logit hashes and intervention checks.
+
+Both scorers confirmed the preregistered token-change criterion on the held-out set. **The paper’s HOLD remains until the Section 4 criterion is met on held-out data.** This test did not measure correctness or exclude an equal-budget value-space edit as required by [Section 4](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).

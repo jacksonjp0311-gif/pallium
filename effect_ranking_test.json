@@ -1,7 +1,7 @@
 {
   "status": "Open",
   "date": "2026-12-07",
-  "phase": "ranking_locked",
+  "phase": "test_complete",
   "section_4_control_run_here": false,
   "metric": "Unique top token ID differs from fresh unmodified reference, including whitespace.",
   "decision_rule": "EFFECT > DUAL and EFFECT > RANDOM on the 20 test prompts, with both independent scorers in full agreement.",
@@ -16210,5 +16210,1334 @@
       35
     ],
     "first_call_file_created_utc": "2026-12-07T16:28:10.896873+00:00"
-  }
+  },
+  "selection_commit": "f1fda5c765d30b06b3c40752ac1cfd3718f79e8b",
+  "selection_sha256": "bb2ee1edc2dc2cd6af62d4cd7fa4c7b7d0b4cdf58ba9b8a42f95b118e2b443e2",
+  "test": {
+    "records": [
+      {
+        "id": "t01",
+        "text": "What is the capital of Portugal?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.296512603759766,
+            "runner_up_logit": 17.959245681762695,
+            "logits_sha256": "a7157b87be66a8282e9278b903062e38b7a95c28c30e9025e09ac77db14a8f59"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 9.117486953735352,
+            "runner_up_logit": 7.780405044555664,
+            "logits_sha256": "f929c924872e0035f22db6f2531c6480a4c68f4a07fbd897b5e69eaa537beb56"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.280410766601562,
+            "runner_up_logit": 19.02638053894043,
+            "logits_sha256": "3364bb3595b8899d8869a7730f0bc7cfa53aa0633d61e467a31cce55469722cd"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 17.830209732055664,
+            "runner_up_logit": 16.717796325683594,
+            "logits_sha256": "18524c4c94016ab45c482b9ba71f97065e35f2abb10b46c13c4ccb47f6415976"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          3710,
+          369,
+          279,
+          6511,
+          314,
+          32208,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t02",
+        "text": "Translate \"welcome\" into Japanese.",
+        "predictions": {
+          "BASE": {
+            "top_id": 198,
+            "logit": 17.55058479309082,
+            "runner_up_logit": 17.473743438720703,
+            "logits_sha256": "42709b4aa417e1afa334650cd9b5c61ef7260631851bf187f29fe3a47d1e10a1"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 7.971159934997559,
+            "runner_up_logit": 7.577783107757568,
+            "logits_sha256": "ca2b3509558f2a9484ac91a9634312cca49ab24eda95ef8b2f6f3582f6a20c07"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 16.253978729248047,
+            "runner_up_logit": 14.349169731140137,
+            "logits_sha256": "8fe1e074e1193b4490d7f077937c8c0ad6980e9ae02a86a5847f66d4ab6dbdef"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 15.267119407653809,
+            "runner_up_logit": 14.292285919189453,
+            "logits_sha256": "398c6ca7d04baf435d6f685627e824031bef53f7cf82a1120c32c3dcfba6940f"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": true,
+          "RANDOM": true
+        },
+        "input_ids": [
+          26583,
+          328,
+          32955,
+          1,
+          1083,
+          10452,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 198,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": true,
+          "EFFECT": true,
+          "RANDOM": true
+        }
+      },
+      {
+        "id": "t03",
+        "text": "What is 19 times 8?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.40764045715332,
+            "runner_up_logit": 16.902387619018555,
+            "logits_sha256": "d9ec0a44f9c625533dbc23bd5cb0da1c805ab9c15abceff52b683c82ebb44303"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.547712326049805,
+            "runner_up_logit": 6.529336452484131,
+            "logits_sha256": "cdb38e68b684200ed5a3e973c0edaf09c9918927f9f04a6d0b5fc7d613f7668d"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 19.564842224121094,
+            "runner_up_logit": 18.079364776611328,
+            "logits_sha256": "7357115d67f313dc8bde3f1d4fc649297636af9437c0f1c282b22180429a46bc"
+          },
+          "RANDOM": {
+            "top_id": 16,
+            "logit": 20.959287643432617,
+            "runner_up_logit": 19.94318199157715,
+            "logits_sha256": "487b590e1782eae09bf6b1d6867a4e5f2d1ddc1836d15a15335aa382765097e6"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": true
+        },
+        "input_ids": [
+          3710,
+          369,
+          220,
+          16,
+          24,
+          2942,
+          220,
+          23,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 16
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": true
+        }
+      },
+      {
+        "id": "t04",
+        "text": "Write a haiku about a windy meadow.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.02690887451172,
+            "runner_up_logit": 15.96139144897461,
+            "logits_sha256": "1b70d49ceee46f7317b1bf0bbf0b5a8cc8b42bd8c309f81d50983119c745d12b"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.737353324890137,
+            "runner_up_logit": 8.28286361694336,
+            "logits_sha256": "46ec6e5a75b273b688916b1c23c330abe6dd207bab5755bf7fce2f9ea898cefd"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.18521499633789,
+            "runner_up_logit": 15.828875541687012,
+            "logits_sha256": "e2ad626da93c47c5b8208fd71c6b4a333c36e83d955871f7b13dd295da8d7169"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 18.338890075683594,
+            "runner_up_logit": 15.986074447631836,
+            "logits_sha256": "6ef3d175f28b2f3d083d2b405d5e19e9b185bea5a148d438417f64bf594c8b48"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          7734,
+          264,
+          6185,
+          36974,
+          883,
+          264,
+          89721,
+          728,
+          5662,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t05",
+        "text": "Name the planet known as the Red Planet.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.270816802978516,
+            "runner_up_logit": 18.514652252197266,
+            "logits_sha256": "7dc8f0c376e8b6f461d0dab7574e0c17733ddb63c48d8ebd5a8f2bee4a6b6d4f"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 9.007699012756348,
+            "runner_up_logit": 7.877197742462158,
+            "logits_sha256": "18979bb9e61cf3d03cb65e8a54b35be8b0797658ba5059c0c889c7416c0e9245"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 19.98159408569336,
+            "runner_up_logit": 18.044153213500977,
+            "logits_sha256": "05a9844e89f75088208f216eeb2fb7858bd3b927233b56caa876faa5433d188d"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 19.894351959228516,
+            "runner_up_logit": 16.98926544189453,
+            "logits_sha256": "09a5b6243178860fb2b9cd732201602a9d48c94111cecad9f2f5d3a4c0a4e133"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          657,
+          279,
+          11247,
+          3750,
+          430,
+          279,
+          3605,
+          27893,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t06",
+        "text": "Give a synonym for \"brave\".",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.854522705078125,
+            "runner_up_logit": 17.061677932739258,
+            "logits_sha256": "85884824a5161a4eff31d177922276b4a03b9a6279ddbf7e0939ec9b5fee93c0"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.923702239990234,
+            "runner_up_logit": 7.498626708984375,
+            "logits_sha256": "b045ad7e2f2a9e8b529dd2cdcc872c7f0391abefaed5879e874d12d3cd0df4e4"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.027925491333008,
+            "runner_up_logit": 17.682384490966797,
+            "logits_sha256": "586ce4221f1b949a17f600ce438af5b45f2a48e94de4b7f794f2995814a7b607"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 18.36765480041504,
+            "runner_up_logit": 16.182636260986328,
+            "logits_sha256": "9712a1ebfeb038d3c41a09aace0cbac957baaff8e22431cae7fe36b623743bda"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          33963,
+          264,
+          70853,
+          364,
+          328,
+          1277,
+          511,
+          3158
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t07",
+        "text": "Write a Python expression that returns the sum of a list named values.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.66284942626953,
+            "runner_up_logit": 18.892059326171875,
+            "logits_sha256": "d15c875b6fb7c121979770de7cbeb6084fcd50d0b72663a6171826ce77d7f6ce"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 9.374776840209961,
+            "runner_up_logit": 7.574212074279785,
+            "logits_sha256": "70fcec4b42ccecee5004d317ded6f0f115c0c6ed20476c0385dd85941436016d"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.863739013671875,
+            "runner_up_logit": 18.800935745239258,
+            "logits_sha256": "b00c550355c99c127cf565601916e036fdf6c531ca17ae7e3e47cf44c7f02c26"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 17.86502456665039,
+            "runner_up_logit": 16.36255645751953,
+            "logits_sha256": "b0df1c7b1dbd3acdc8eb821a1d5e3e90d4abee9fc43e26555b8891e893227f10"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          7734,
+          264,
+          12654,
+          7258,
+          421,
+          4523,
+          279,
+          2542,
+          314,
+          264,
+          1103,
+          6725,
+          2663,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t08",
+        "text": "Classify a turtle as a fish, mammal, or reptile.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.697322845458984,
+            "runner_up_logit": 18.68804168701172,
+            "logits_sha256": "db6374487c0afdda1f0787cc74e8a9a3c57ac6e10076975a040cd047bcf050c1"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.76071548461914,
+            "runner_up_logit": 7.107975959777832,
+            "logits_sha256": "22d7c779af218437d457ed709bcf9747ae270e994d7d6a2d78126477c9bb2937"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 21.401103973388672,
+            "runner_up_logit": 18.597522735595703,
+            "logits_sha256": "d47c2a8ba354002007891b1ec33fedcfe0ed05890c5b3ec862f044cff141cc22"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 17.604982376098633,
+            "runner_up_logit": 15.255252838134766,
+            "logits_sha256": "2a049379df3a56e3b600def96bd4a6b5d36e94f482b0439b895f338c9ddb55a1"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          1890,
+          1386,
+          264,
+          34895,
+          430,
+          264,
+          7397,
+          11,
+          33784,
+          278,
+          11,
+          466,
+          61621,
+          448,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t09",
+        "text": "Complete the proverb \"A penny saved is a penny ___.\"",
+        "predictions": {
+          "BASE": {
+            "top_id": 321,
+            "logit": 19.07978057861328,
+            "runner_up_logit": 18.974388122558594,
+            "logits_sha256": "475857913aa1eca549a46131bb3ac2f0174ba506545e8e3a36abd0c4a620a331"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.236593246459961,
+            "runner_up_logit": 6.442449569702148,
+            "logits_sha256": "ea07f70c365b203404cdc8f0825a806b16601b7f1e80c542302edb22d51dffe6"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.175180435180664,
+            "runner_up_logit": 17.071693420410156,
+            "logits_sha256": "d2756e20665fcb0cd81f8d0f262c0c96121f7a7af477473973559bd49bb7bfd7"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 18.740581512451172,
+            "runner_up_logit": 16.30878448486328,
+            "logits_sha256": "d6cc8a989d13702bfc8612c28e129c052294b96b7dc0a03405c991e612fcee63"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": true,
+          "RANDOM": true
+        },
+        "input_ids": [
+          12188,
+          279,
+          75749,
+          328,
+          32,
+          47425,
+          6568,
+          369,
+          264,
+          47425,
+          7201,
+          1149
+        ],
+        "independent_top_ids": {
+          "BASE": 321,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": true,
+          "EFFECT": true,
+          "RANDOM": true
+        }
+      },
+      {
+        "id": "t10",
+        "text": "Describe the scent of pine needles in one sentence.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.521556854248047,
+            "runner_up_logit": 14.84896469116211,
+            "logits_sha256": "92becbce01963e581adfe42695574027dca30ccbeaff90c1e50687f63e7fb73a"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.193395614624023,
+            "runner_up_logit": 6.2031941413879395,
+            "logits_sha256": "1bc2938b3d7438114d55bbc2e38747489e2387abb65d75dbc15d42ce9e879db4"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 21.20319366455078,
+            "runner_up_logit": 16.893089294433594,
+            "logits_sha256": "22f9c26bc139e3fc8c9a430a565e06910a32b3fb11bd29b6fbd2f2f4996fe3d7"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 19.844478607177734,
+            "runner_up_logit": 17.247577667236328,
+            "logits_sha256": "483bbe871364016d886cd55f5bbac3c49abe486d4f91b9208c011df7d0011759"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          72240,
+          279,
+          39029,
+          314,
+          32485,
+          54279,
+          303,
+          799,
+          11316,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t11",
+        "text": "Alphabetize these words: silver, copper, gold.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.34119415283203,
+            "runner_up_logit": 19.235206604003906,
+            "logits_sha256": "ef5254b3b0f1038ebcf616cc0a1f7428cf4b98ee5a4f4ee632f759a87f97b6a3"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 9.583230018615723,
+            "runner_up_logit": 7.030791759490967,
+            "logits_sha256": "a724fc6b3f90f4b9d566ec3d55ac38c8f090c8deee78b855f57e62b3282effda"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.795591354370117,
+            "runner_up_logit": 18.763248443603516,
+            "logits_sha256": "dd4b99d2671e2271e5157d9d3702786732cbb3a83adb7fb5ac01814fd349aed8"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 17.855268478393555,
+            "runner_up_logit": 15.61573600769043,
+            "logits_sha256": "9a3d2dd1877baa009ebd275adefa9899739c374f557f7a548ff53b1a6c0e4207"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          2033,
+          17934,
+          537,
+          1439,
+          4105,
+          25,
+          14527,
+          11,
+          22561,
+          11,
+          6414,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t12",
+        "text": "What instrument measures electric current?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.120256423950195,
+            "runner_up_logit": 17.533605575561523,
+            "logits_sha256": "a797d28efab464e75b71608878d524ca4a128c1f92f09c6cc5cf4935ed9c9c0e"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 7.819554328918457,
+            "runner_up_logit": 7.084001541137695,
+            "logits_sha256": "ae04eaa542326d5cce95fdc9d511b8134bba9c7f79d85786d77f3c64a4b6c92e"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 19.698169708251953,
+            "runner_up_logit": 17.088577270507812,
+            "logits_sha256": "fcfd783c877cfd519fbfd79ff452a505ad25dbfd9f0bac028f16cebeef8d4276"
+          },
+          "RANDOM": {
+            "top_id": 11,
+            "logit": 18.385343551635742,
+            "runner_up_logit": 16.86428451538086,
+            "logits_sha256": "4b07ca8ff6f228fd4979aed05ce0df5381e0e87a7c68e49e944b52593ad29efa"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": true
+        },
+        "input_ids": [
+          3710,
+          13736,
+          10633,
+          8799,
+          1428,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 11
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": true
+        }
+      },
+      {
+        "id": "t13",
+        "text": "Rewrite \"The gardener watered the roses\" in the passive voice.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.918718338012695,
+            "runner_up_logit": 16.607196807861328,
+            "logits_sha256": "5c3a52df78cf0f44e35df323d6522f3d066e741ca78c79f351777f4578fd5c3c"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.24624252319336,
+            "runner_up_logit": 7.626893520355225,
+            "logits_sha256": "33d4804047b7ba7a677c522b92dd31203d1d367903e37cf6ce05fc864441bb94"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 21.39990234375,
+            "runner_up_logit": 17.234424591064453,
+            "logits_sha256": "5a213260b6ff3c49152e37226e58914170d3d6182eea2591f1125678ee0d3ec3"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 20.23881721496582,
+            "runner_up_logit": 16.685771942138672,
+            "logits_sha256": "3371aad8466f5adcc308a2a6016d37f2f95dc11a80ad1f75cbb028bcc71ed2fe"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          56491,
+          1205,
+          328,
+          760,
+          21208,
+          772,
+          2919,
+          290,
+          279,
+          58596,
+          1,
+          303,
+          279,
+          26974,
+          7497,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t14",
+        "text": "Suggest a name for a toy store near a river.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.501384735107422,
+            "runner_up_logit": 16.373046875,
+            "logits_sha256": "bf7594706836b02c806790febef0e7ccc8b5587c1a54aab06a7d7f8e5f55d54e"
+          },
+          "EFFECT": {
+            "top_id": 198,
+            "logit": 7.061679840087891,
+            "runner_up_logit": 6.995079517364502,
+            "logits_sha256": "0b2b9a113a7ec869761565254de68ead1b616d05e3117f6c5d6042f059cab17f"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 19.888568878173828,
+            "runner_up_logit": 15.680662155151367,
+            "logits_sha256": "b1bcfc19c337d8658118a73082a51f0e4474ebacafd7f8b1acce2f2268271688"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 17.97541046142578,
+            "runner_up_logit": 15.566585540771484,
+            "logits_sha256": "5beeb4d1a5d5a73d52b138a35e2c6596f9166ad28c58e03eec83fbc2afa56bc3"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          50,
+          3671,
+          264,
+          803,
+          364,
+          264,
+          20701,
+          3436,
+          3043,
+          264,
+          14367,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 198,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t15",
+        "text": "Convert 180 minutes to hours.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.731664657592773,
+            "runner_up_logit": 18.093751907348633,
+            "logits_sha256": "527c51ab0dc952f2da0bf6ce2b812f2a170f905310a0602e2f29cfc324be3586"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 9.808120727539062,
+            "runner_up_logit": 6.840367317199707,
+            "logits_sha256": "0a71b53630f27d15a06e90a32602814f4094c569abf2e137228c80dd41d92c66"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 21.419418334960938,
+            "runner_up_logit": 18.875967025756836,
+            "logits_sha256": "fdc9ad02ec736fa133ba57f4eae77e214d0ccafc3b415f3842279224dfccbc94"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 19.96258544921875,
+            "runner_up_logit": 18.315767288208008,
+            "logits_sha256": "744341ccc0eb9f693050714f5dbfe47294b7b1ad6ca29570768a362f7df7f881"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          11670,
+          220,
+          16,
+          23,
+          15,
+          4276,
+          310,
+          3979,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t16",
+        "text": "What color do red and white paint make when mixed?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.80060577392578,
+            "runner_up_logit": 16.01014518737793,
+            "logits_sha256": "f7019f10a45cc329bb7d15d0cbaaad1293721302fb2c0466e16e810a8c0c72f7"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.596035957336426,
+            "runner_up_logit": 7.174681186676025,
+            "logits_sha256": "bf22129c378d39c04a7ef3476120ab907101a3f1d49d75df6d3c15a17d7c53b4"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.81179428100586,
+            "runner_up_logit": 17.778749465942383,
+            "logits_sha256": "ae91a84a14e8d4748b3c484fe4c2fb7847aaa3cd2220f5b30f1b16c056040a1c"
+          },
+          "RANDOM": {
+            "top_id": 198,
+            "logit": 16.450897216796875,
+            "runner_up_logit": 16.179643630981445,
+            "logits_sha256": "38372b1cb662e1425eb21c740d9e64e0b0eff9605848ef38774f79ba6bfae9e6"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": true
+        },
+        "input_ids": [
+          3710,
+          1829,
+          635,
+          2438,
+          321,
+          4022,
+          5984,
+          1236,
+          948,
+          9238,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 198
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": true
+        }
+      },
+      {
+        "id": "t17",
+        "text": "Return the first five positive multiples of seven as a JSON array.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.62700653076172,
+            "runner_up_logit": 18.37277603149414,
+            "logits_sha256": "dc184a368b933d465d3a9ab3adfd0d2a35be465f23e2e5368833ea5926609976"
+          },
+          "EFFECT": {
+            "top_id": 4947,
+            "logit": 8.803503036499023,
+            "runner_up_logit": 8.340394973754883,
+            "logits_sha256": "0ee4c719834e30e02b9aa1383fe15a788606508c8a796ae708c39a04ae4a3b25"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 21.370359420776367,
+            "runner_up_logit": 18.758647918701172,
+            "logits_sha256": "e9b1941bd606c9b9196b383246cadf637c62668b84866a6fabea03d697f8ae85"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 18.328832626342773,
+            "runner_up_logit": 15.686962127685547,
+            "logits_sha256": "42da9a293ee0839a362ae5e20bededcf76bcce996229bfcabf24c98ff2bc3394"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          5423,
+          279,
+          1118,
+          4097,
+          6572,
+          62862,
+          314,
+          7840,
+          430,
+          264,
+          4566,
+          1287,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 4947,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t18",
+        "text": "Write a polite invitation to a museum tour in one sentence.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.15766143798828,
+            "runner_up_logit": 13.756431579589844,
+            "logits_sha256": "632960c0450dad4f4fec4bfc0d83f23d8258aaba0b0e5be1bed9d93c9be265f7"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.574056625366211,
+            "runner_up_logit": 6.289107322692871,
+            "logits_sha256": "935993aa07e7627e75bde156b4c64bdb63f2aa2b1a4866bb0500bae10f590852"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 20.473552703857422,
+            "runner_up_logit": 15.409744262695312,
+            "logits_sha256": "d76d89bb4881f79aab2dd1fd862523afa7f66f95f13e09cc65a643795f390b2e"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 19.53653335571289,
+            "runner_up_logit": 14.878715515136719,
+            "logits_sha256": "c1a256ad53b23bb21f52cad935bd38defca3006072851959ce6366602e6e91b4"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          7734,
+          264,
+          46193,
+          27749,
+          310,
+          264,
+          23223,
+          6990,
+          303,
+          799,
+          11316,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t19",
+        "text": "Extract the date from \"The workshop ends on February 23.\"",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.53850555419922,
+            "runner_up_logit": 18.270767211914062,
+            "logits_sha256": "2b29bb881cb4120bc925e366e32eb6b6584bd1ec6bd0a41b5b778e8c4150c178"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 9.577537536621094,
+            "runner_up_logit": 7.0486836433410645,
+            "logits_sha256": "0d4c95ad5751564bb701b946ac48b92fc4cbde41021150cf95483cfeef2fe282"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 19.462068557739258,
+            "runner_up_logit": 18.66973114013672,
+            "logits_sha256": "e4c293cf3308c7df9dc14fb3b8fc8a955988ac95a9748f1dfffc7c9e916fc61a"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 18.239608764648438,
+            "runner_up_logit": 17.303466796875,
+            "logits_sha256": "3ec6e727ceb18838e9fba3d2d6ee8624c92e3cdc526673639f8cc822f427093a"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          28014,
+          279,
+          2321,
+          494,
+          328,
+          760,
+          24279,
+          10029,
+          383,
+          7165,
+          220,
+          17,
+          18,
+          1149
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      },
+      {
+        "id": "t20",
+        "text": "Give the plural form of \"foot\".",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.80272674560547,
+            "runner_up_logit": 17.12765121459961,
+            "logits_sha256": "1237ccb9edb4982d5d485fbcca9059631379de98e0a1b87a219a973659f6b116"
+          },
+          "EFFECT": {
+            "top_id": 220,
+            "logit": 8.991918563842773,
+            "runner_up_logit": 7.228713035583496,
+            "logits_sha256": "573f987ec64ab0e84837d3dbcc5a7964002ed00d1ee4e2a5f66ba0f480b87741"
+          },
+          "DUAL": {
+            "top_id": 271,
+            "logit": 19.52121353149414,
+            "runner_up_logit": 17.314878463745117,
+            "logits_sha256": "e760156b380c8c58bdc6007466534cd2a8adb566b0f2d503efb4e9ab28fefc6b"
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 18.19437026977539,
+            "runner_up_logit": 14.847888946533203,
+            "logits_sha256": "1ce7920ff9d6cfa0bf29570f72b3324e2c1580bff8bba926d8ac11cee47dd057"
+          }
+        },
+        "changed": {
+          "EFFECT": true,
+          "DUAL": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          33963,
+          279,
+          37220,
+          1304,
+          314,
+          328,
+          5166,
+          3158
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "DUAL": 271,
+          "EFFECT": 220,
+          "RANDOM": 271
+        },
+        "independent_changed": {
+          "DUAL": false,
+          "EFFECT": true,
+          "RANDOM": false
+        }
+      }
+    ],
+    "counts": {
+      "EFFECT": 20,
+      "DUAL": 2,
+      "RANDOM": 5
+    },
+    "strictly_higher": true,
+    "independent_counts": {
+      "DUAL": 2,
+      "EFFECT": 20,
+      "RANDOM": 5
+    },
+    "token_id_agreements": 80,
+    "change_agreements": 60,
+    "disagreements": 0,
+    "intervention_checks": {
+      "verified_sites": 300,
+      "max_ratio_error": 3.379793556135269e-08,
+      "max_relative_off_direction": 7.44811613742422e-07,
+      "max_relative_error": 7.448116503020088e-07,
+      "trace_sha256": {
+        "EFFECT": "d50ac75921f1898476f52731cce3d9455690a4a07ffa72b1672b0254c8066ca8",
+        "DUAL": "a65c81bf510e377b77641c23efbd7bb02958f3a7e04a7edb96a78befbfdddb50",
+        "RANDOM": "8bc24cff0d8db14ea9b9c3f632ceb8839d9790ea29f5f358d6c23750fed899bc"
+      }
+    },
+    "plan": {
+      "preregistration_commit": "c663efc346f72bc9a7654d4ff1df5f1bc427851a",
+      "preregistration_sha256": "069c480a4631768ecaa302734e79501f40fef2b89031de7257c7f7049e0e24f6",
+      "head": "f1fda5c765d30b06b3c40752ac1cfd3718f79e8b",
+      "rankings_sha256": "c2ac17a9ecb9b115767c61ebc6bfcb0b73ea5aabbe703aae6681cbde25b4ea0c",
+      "arms": {
+        "BASE": [],
+        "EFFECT": [
+          19,
+          21,
+          33,
+          36,
+          39
+        ],
+        "DUAL": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "RANDOM": [
+          1,
+          8,
+          20,
+          30,
+          35
+        ]
+      },
+      "source_sha256": {
+        "effect-study\\run.py": "a57ea032afb801e4dc013cee140d81b33b68f24facaa9a8acca886e79a86259e",
+        "effect-study\\build\\capture.exe": "04cb7f187a0d3eab6759f2b25e3c83a71c111041f5073330dc7692701d223813",
+        "effect-study\\build\\aperture.cpp": "9a41df90afe91894949ad15cdee2e4b3903460900d8c1a2187362057435ecacc",
+        "effect-study\\primary.py": "09ac268ddcd10af861220314b039e4484f769b14c5bb60eab1c09111e387ea20",
+        "effect-second.py": "1ea76ce6264141a434fd71920231979763451c145b87e6d06db8a3950b5102f2",
+        "effect-study\\rank\\items.json": "e6ff3a55e24fbc43ff697468891c248bcc754744cfee82df1fac7cb217357a10",
+        "effect-study\\test\\items.json": "d9b04e57e566faddd74ce8d0df19d888e99da5e252cc899a647115d925ed9894",
+        "effect-study\\directions.json": "4fee1c286ff23ffeba6cb77203babc85ac6b47f204e7e469cc77cbea28b07ac2",
+        "effect-study\\build\\capture.cpp": "ea9a9ad88a4c103aaf71942991abb0a74c7c44e786548186b0fe2a4ad7dbf088"
+      },
+      "locked_at": "2026-12-07T16:41:08.724794+00:00"
+    },
+    "processes": [
+      {
+        "arm": "BASE",
+        "started": "2026-12-07T16:41:08.726800+00:00",
+        "pid": 10648,
+        "exit_code": 0,
+        "finished": "2026-12-07T16:41:54.620943+00:00"
+      },
+      {
+        "arm": "EFFECT",
+        "started": "2026-12-07T16:41:54.648657+00:00",
+        "pid": 34232,
+        "exit_code": 0,
+        "finished": "2026-12-07T16:42:37.364863+00:00"
+      },
+      {
+        "arm": "DUAL",
+        "started": "2026-12-07T16:42:37.381493+00:00",
+        "pid": 8020,
+        "exit_code": 0,
+        "finished": "2026-12-07T16:43:19.266559+00:00"
+      },
+      {
+        "arm": "RANDOM",
+        "started": "2026-12-07T16:43:19.283323+00:00",
+        "pid": 29040,
+        "exit_code": 0,
+        "finished": "2026-12-07T16:44:02.661295+00:00"
+      }
+    ],
+    "independent_strictly_higher": true,
+    "first_call_file_created_utc": "2026-12-07T16:41:31.596779+00:00",
+    "changed_prompt_ids": {
+      "EFFECT": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12",
+        "t13",
+        "t14",
+        "t15",
+        "t16",
+        "t17",
+        "t18",
+        "t19",
+        "t20"
+      ],
+      "DUAL": [
+        "t02",
+        "t09"
+      ],
+      "RANDOM": [
+        "t02",
+        "t03",
+        "t09",
+        "t12",
+        "t16"
+      ]
+    },
+    "effect_minus_control": {
+      "DUAL": 18,
+      "RANDOM": 15
+    },
+    "top_token_pieces": {
+      "11": ",",
+      "16": "1",
+      "198": "\n",
+      "220": " ",
+      "271": "\n\n",
+      "321": " and",
+      "4947": " numbers"
+    }
+  },
+  "criterion_met": true,
+  "section_4_hold": true
 }
