@@ -95,3 +95,23 @@ Each condition ran in a separate process with a fresh model. All 20 unmodified l
 We used V1’s native full- and linear-attention output projections. The literal 16-cycle is orthogonal with determinant −1, so it reverses orientation. V1’s three-cycle had determinant +1. Each scale condition multiplied the first 16 rows’ Q8_0 block scales by 1.5 with one binary16 rounding step. Signed codes stayed fixed. The maximum absolute coefficient error from rounding was about 0.000242 in each scale condition.
 
 The [V2 preregistration](docs/PRE_REG_EDIT_TEST_V2.md) and [raw comparison](edit_test_v2.json) record the decision rules, per-prompt predictions and rounding checks. The larger cycle did not exceed V1, so the criterion was not met. **The HOLD remains until the preregistered criterion is met.** Next-token changes alone do not establish correctness or satisfy the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Edit Test V3 — Open
+
+**2026-12-07 · The targeted update did not outperform both controls.**
+
+| Condition | Zero-based layers | Next token changed | Unchanged |
+| --- | --- | ---: | ---: |
+| Targeted rank-one update | 3, 4, 5, 9, 10 | 0/20 (0%) | 20/20 |
+| Direction ablation | 3, 4, 5, 9, 10 | 1/20 (5%) | 19/20 |
+| Isolated random placement | 20, 21, 27, 34, 38 | 17/20 (85%) | 3/20 |
+
+The unmodified and targeted runs predicted token 271 (two newlines) on all 20 prompts. Ablation changed only `e09`, to token 321. Random placement kept token 271 on `e08`, `e14` and `e20`. Of its 17 changes, 13 were to token 198 (one newline). All token-ID changes counted, including whitespace.
+
+The [preregistered rule](docs/PRE_REG_EDIT_TEST_V3.md) required strictly more changed predictions than each control. Both independent scorers agreed on all 80 top token IDs and all 60 paired change decisions. The same 20 prompts were held out from layer selection and used in V1 and V2. The fresh reference reproduced every original logit vector byte for byte.
+
+We recovered the highest-confidence accepted input direction at each agreement layer by replaying the frozen reverse search. At the final prompt token, the targeted condition amplified that component until the local residual update had four times its original norm. Ablation removed the component. The random control transferred the same five directions in order to the V1 random layers. Each condition ran in its own process with read-only weights.
+
+All 200 amplification checks and 100 ablation checks met the frozen tolerances after float32 readback. The maximum absolute error in the 4× ratio was 4.42e-08. The largest remaining ablated projection was 9.72e-09 of the original local update norm. The [raw comparison](edit_test_v3.json) includes per-prompt token IDs, direction provenance and site-level checks.
+
+**The HOLD remains until the preregistered criterion is met on held-out prompts.** This test measures token change. It does not establish correctness or satisfy the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
