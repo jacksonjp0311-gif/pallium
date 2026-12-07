@@ -77,3 +77,21 @@ The [preregistration](docs/PRE_REG_EDIT_TEST.md) required strictly more changes 
 Both independent scorers agreed on all 80 top token IDs, all 60 change decisions and the comparison. [Raw token IDs, scores and per-prompt decisions](edit_test.json) are available for all four model states, including the unmodified reference.
 
 **The HOLD remains until the preregistered criterion is met on held-out data.** This test measures next-token change. It does not establish correctness or the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Edit Test V2 — Open
+
+**2026-12-07 · 20 prompts reused from V1**
+
+| Condition | Zero-based layers | Next token changed |
+| --- | --- | ---: |
+| 16-row cycle | 3, 4, 5, 9, 10 | 0/20 (0%) |
+| 1.5× scale | 3, 4, 5, 9, 10 | 0/20 (0%) |
+| Isolated 1.5× random control | 20, 21, 27, 34, 38 | 0/20 (0%) |
+
+**Neither comparison showed an increase.** The 16-row cycle tied the three-row result from V1 at 0/20. Agreement scaling tied random scaling, a difference of zero prompts.
+
+Each condition ran in a separate process with a fresh model. All 20 unmodified logit vectors matched V1 byte for byte. Every edited logit vector differed from its unmodified counterpart, but token 271 remained the unique top prediction on every prompt in all four runs. Both scorers agreed on all 80 top token IDs and 60 change decisions. The prompts were held out from layer selection and had already been evaluated in V1.
+
+We used V1’s native full- and linear-attention output projections. The literal 16-cycle is orthogonal with determinant −1, so it reverses orientation. V1’s three-cycle had determinant +1. Each scale condition multiplied the first 16 rows’ Q8_0 block scales by 1.5 with one binary16 rounding step. Signed codes stayed fixed. The maximum absolute coefficient error from rounding was about 0.000242 in each scale condition.
+
+The [V2 preregistration](docs/PRE_REG_EDIT_TEST_V2.md) and [raw comparison](edit_test_v2.json) record the decision rules, per-prompt predictions and rounding checks. The larger cycle did not exceed V1, so the criterion was not met. **The HOLD remains until the preregistered criterion is met.** Next-token changes alone do not establish correctness or satisfy the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
