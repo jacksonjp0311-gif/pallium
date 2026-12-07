@@ -168,3 +168,42 @@ The unmodified model predicted two newlines (ID 271) on every prompt. The effect
 We reused the five V3 directions, the frozen effect ranking and the fourfold rank-one update. The reference and three conditions ran in separate processes. All 300 intervention sites passed the preregistered checks. Both independent scorers agreed on all 80 top token IDs, decoded pieces and whitespace classifications, all 60 raw change decisions, all 60 non-whitespace change decisions and the strict comparison. The [raw comparison](effect_ranking_test_v2.json) records the predictions and decisions for each prompt.
 
 **The preregistered criterion was not met. The HOLD remains until that criterion is met on held-out data.** This test did not assess correctness or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Non-Whitespace Ranking Test — Open
+
+**2026-12-07 · The non-whitespace ranking outperformed both controls.** The [preregistration](docs/PRE_REG_NONWS_RANKING.md) required strictly more qualifying changes than each control on the same 20 new prompts. A tie with either control fails.
+
+| Test condition | Zero-based layers in application order | Non-whitespace changes | All changes | Changes to pure whitespace |
+| --- | --- | ---: | ---: | ---: |
+| Non-whitespace ranking | 11, 15, 21, 22, 36 | 13/20 | 18/20 | 5/20 |
+| Prior effect ranking | 19, 21, 33, 36, 39 | 3/20 | 20/20 | 17/20 |
+| Random placement | 4, 20, 23, 25, 28 | 5/20 | 14/20 | 9/20 |
+
+The non-whitespace ranking produced **10 more qualifying changes** than the prior effect ranking and **8 more** than random placement. Its 13 qualifying predictions comprised five equals signs with a leading space, three periods, two instances of the digit 1 and one each of “ equals”, “ usually” and “ and”. Punctuation and symbols count under the frozen definition.
+
+A change required a different top token ID from the fresh unmodified reference. As in V2, the qualifying count excludes changes to tokens made entirely of spaces, line feeds or tabs. A leading space followed by text qualifies. Each condition and the reference ran in a separate model process. All three interventions used the same five V3 directions in source order, paired with ascending destination layers.
+
+### Single-layer non-whitespace counts
+
+The [selection commit](https://github.com/jacksonjp0311-gif/pallium/commit/866e5bf2f929ae14e687be2a598922b15df6669f) froze the top five before any test prefill. In rank order, they were **36 (16/40), 15 (15/40), 22 (15/40), 11 (14/40), 21 (14/40)**.
+
+The lower-index rule ordered the two ties within the top five. Layers 21 and 36 also belonged to the prior effect control.
+
+Each block was tested alone on the same 40 ranking prompts. Each recovered direction was used on eight prompts with the same assignment across all blocks. The ranking and test prompts were disjoint from each other and all earlier sets. Each cell below gives the qualifying count out of 40.
+
+| Layer | Changes | Layer | Changes | Layer | Changes | Layer | Changes |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 0 | 10 | 8 | 20 | 5 | 30 | 10 |
+| 1 | 1 | 11 | 14 | 21 | 14 | 31 | 8 |
+| 2 | 1 | 12 | 5 | 22 | 15 | 32 | 6 |
+| 3 | 0 | 13 | 11 | 23 | 8 | 33 | 5 |
+| 4 | 1 | 14 | 0 | 24 | 11 | 34 | 7 |
+| 5 | 2 | 15 | 15 | 25 | 6 | 35 | 5 |
+| 6 | 2 | 16 | 6 | 26 | 4 | 36 | 16 |
+| 7 | 1 | 17 | 7 | 27 | 2 | 37 | 7 |
+| 8 | 3 | 18 | 12 | 28 | 8 | 38 | 4 |
+| 9 | 0 | 19 | 11 | 29 | 7 | 39 | 11 |
+
+Both independent scorers agreed on all 1,640 ranking and 80 test token IDs, decoded bytes and whitespace flags. They agreed on the raw and qualifying decisions for all 1,600 ranking and 60 test comparisons, the full ranking and the strict comparison. All 1,900 intervention checks passed. The [raw ranking and comparison](nonws_ranking_test.json) includes per-prompt results and logit hashes.
+
+The preregistered non-whitespace criterion was **met** on the held-out set. **The paper’s HOLD remains until the Section 4 criterion is met on held-out data.** This test did not assess correctness or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
