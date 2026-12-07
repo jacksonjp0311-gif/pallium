@@ -152,3 +152,19 @@ Each block was tested alone on the same 40 ranking prompts with eight prompts pe
 Both independent scorers agreed on all 1,640 ranking token IDs and 1,600 change decisions, all 80 test token IDs and 60 change decisions, the full ranking and the strict comparison. The [raw comparison](effect_ranking_test.json) includes prompt-level predictions, both scorers’ decisions, logit hashes and intervention checks.
 
 Both scorers confirmed the preregistered token-change criterion on the held-out set. **The paper’s HOLD remains until the Section 4 criterion is met on held-out data.** This test did not measure correctness or exclude an equal-budget value-space edit as required by [Section 4](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Effect Ranking Test V2 — Open
+
+**2026-12-07 · The effect-ranked layers did not outperform both controls.** On 20 new held-out prompts, all 20 effect-ranked changes produced pure whitespace. The effect-ranked set tied the dual-ranking set at zero qualifying changes and had eight fewer than random placement.
+
+| Condition | Zero-based layers in application order | Non-whitespace changes | All changes | Changes to pure whitespace |
+| --- | --- | ---: | ---: | ---: |
+| Frozen effect ranking | 19, 21, 33, 36, 39 | 0/20 | 20/20 | 20/20 |
+| Dual-ranking agreement | 3, 4, 5, 9, 10 | 0/20 | 0/20 | 0/20 |
+| Random placement | 22, 25, 27, 28, 38 | 8/20 | 14/20 | 6/20 |
+
+The unmodified model predicted two newlines (ID 271) on every prompt. The effect-ranked update changed that prediction to a single space (ID 220) on 19 prompts and a single newline (ID 198) on `w04`. The eight qualifying random changes were five instances of “ In”, one “?”, one “ equals” and one “ Write”. A leading space followed by text qualifies under the [preregistered rule](docs/PRE_REG_EFFECT_RANKING_V2.md).
+
+We reused the five V3 directions, the frozen effect ranking and the fourfold rank-one update. The reference and three conditions ran in separate processes. All 300 intervention sites passed the preregistered checks. Both independent scorers agreed on all 80 top token IDs, decoded pieces and whitespace classifications, all 60 raw change decisions, all 60 non-whitespace change decisions and the strict comparison. The [raw comparison](effect_ranking_test_v2.json) records the predictions and decisions for each prompt.
+
+**The preregistered criterion was not met. The HOLD remains until that criterion is met on held-out data.** This test did not assess correctness or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
