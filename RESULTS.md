@@ -57,3 +57,23 @@ We ranked layers by mean sensitivity across all 20 prompts. For reverse confiden
 [Raw rankings and per-pair matches](rankings.json) include all 39 layers. The remaining 31 layers had zero accepted candidates.
 
 **The HOLD remains in effect.** The unrestricted [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed) has not been run. The earlier restricted affine comparison was separate. This analysis made no model edits.
+
+## Edit Test — Open
+
+**2026-12-07 · Held-out prompts · The agreement set did not outperform both controls.**
+
+We tested the agreement set at zero-based layers **3, 4, 5, 9 and 10**. A change means the unique highest-logit token immediately after the prompt differed from the unmodified model’s prediction. All conditions used the same 20 fresh prompts, one for each original task type.
+
+| Condition | Layers | Next token changed | Unchanged |
+| --- | --- | ---: | ---: |
+| Agreement rotation | 3, 4, 5, 9, 10 | 0/20 (0%) | 20/20 |
+| Same-position ablation | 3, 4, 5, 9, 10 | 1/20 (5%) | 19/20 |
+| Random rotation | 20, 21, 27, 34, 38 | 0/20 (0%) | 20/20 |
+
+The unmodified model predicted token 271 on all 20 prompts. The only change occurred on the proverb prompt `e09`, where ablation changed the top token from 271 to 21708.
+
+The [preregistration](docs/PRE_REG_EDIT_TEST.md) required strictly more changes than each control. A tie fails that rule. The rotations cycled the first three attention output rows at each selected layer. Ablation zeroed those same rows. Each condition ran in a separate model process. The random control had no effect on the primary instance.
+
+Both independent scorers agreed on all 80 top token IDs, all 60 change decisions and the comparison. [Raw token IDs, scores and per-prompt decisions](edit_test.json) are available for all four model states, including the unmodified reference.
+
+**The HOLD remains until the preregistered criterion is met on held-out data.** This test measures next-token change. It does not establish correctness or the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).

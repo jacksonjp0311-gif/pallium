@@ -1,0 +1,1160 @@
+{
+  "status": "Open",
+  "date": "2026-12-07",
+  "hold": true,
+  "section_4_control_run_here": false,
+  "metric": "Unique next-token ID differs from the unmodified model on the same held-out prompt.",
+  "decision_rule": "AGREEMENT count must strictly exceed both ABLATION and RANDOM counts, independently confirmed by both scorers.",
+  "preregistration": "docs/PRE_REG_EDIT_TEST.md",
+  "preregistration_commit": "6aabaca632dd81e6c2c3a459020c8d9e096f1e29",
+  "preregistration_sha256": "36a84b351a76641efcd731b0954cba780b0ba0b5361671af7ae125a1f267915e",
+  "ranking_sha256": "c2ac17a9ecb9b115767c61ebc6bfcb0b73ea5aabbe703aae6681cbde25b4ea0c",
+  "model": "Qwen4-35B-A3B-Q4_K_M",
+  "runtime": "llama.cpp b12977, Vulkan",
+  "model_and_library_sha256": {
+    "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+    "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+    "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+    "llama.dll": "cb05b45b711db2a108badc576c64f27252e4ad8d570c5f83487c6728f3a18a8d",
+    "ggml.dll": "8d9e6adfdc1487c62e729402cf6f4647f2a6adf323f7fd96aaf77ff3a2b2112e",
+    "ggml-base.dll": "1197154fccbceb288ef002e27b5901b034c9c3cb2ce488e125ba26599aae6636",
+    "ggml-vulkan.dll": "398af643eab9cb68af95963c3f35852cd36f1a2f78ab6f05f9f0055029ded7cd"
+  },
+  "positions": {
+    "BASE": [],
+    "AGREEMENT": [
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "ABLATION": [
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "RANDOM": [
+      20,
+      21,
+      27,
+      34,
+      38
+    ]
+  },
+  "random_draw_order": [
+    21,
+    27,
+    20,
+    38,
+    34
+  ],
+  "row_operation": {
+    "AGREEMENT": [
+      2,
+      0,
+      1
+    ],
+    "ABLATION": "zero rows 0, 1, 2",
+    "RANDOM": [
+      2,
+      0,
+      1
+    ]
+  },
+  "row_operation_convention": "Each list gives the original source row for destinations 0, 1, 2 in that order.",
+  "held_out_prompt_source": "The array in docs/PRE_REG_EDIT_TEST.md, keyed by prompt_id.",
+  "protocol_lock_utc": "2026-12-07T15:23:42.378290+00:00",
+  "source_sha256": {
+    "run_edit.py": "71df4a130bb7dc29703513865b0efdb3f309342a17db6c10d59b1fe761f02170",
+    "capture.exe": "c9546b90e92d19e4fd7270b01a2bace043fb494b88525cb77b2825bc2bcbda52",
+    "capture.cpp": "412c31f0fee2f7bfb2528e97a4fc4b25c9db104987fb29e38b0a594c271e8edb",
+    "aperture.cpp": "9a41df90afe91894949ad15cdee2e4b3903460900d8c1a2187362057435ecacc",
+    "primary.py": "44ac39c6090eb3b940f071d9747c184be130a590206355fb129d1da6cfadd44d",
+    "edit-second.py": "7d97ddad47a256d401ea94171b79d7bcfcac33a1253bcf933d495c1f4e476cf2",
+    "items.json": "e788597b5a88b48f97cd6d536ad6f110734e7e585d848684ceb329ff746bfe86"
+  },
+  "isolated_processes": {
+    "BASE": {
+      "changes": [],
+      "third_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "restored_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "started": "2026-12-07T15:23:42.392534+00:00",
+      "pid": 41036,
+      "exit_code": 0,
+      "finished": "2026-12-07T15:24:28.040847+00:00"
+    },
+    "AGREEMENT": {
+      "changes": [
+        {
+          "layer": 3,
+          "tensor": "blk.3.attn_output.weight",
+          "offset": 4476743712,
+          "original_sha256": "84f685e9154010b8e88da7c9f84465e989eb5d31f2704aa9e1a22c7cd29ca6e9",
+          "applied_sha256": "d737ccc5bf2ef3e273923cce3b8d9a2674003cc01fce0a2f6f5b672b7759ec66",
+          "changed_bytes": 12900
+        },
+        {
+          "layer": 4,
+          "tensor": "blk.4.ssm_out.weight",
+          "offset": 4647931296,
+          "original_sha256": "84cc418379258ed8174f9c4cc577bf9e15c035c394e47a489d7601c88c67fd94",
+          "applied_sha256": "72563582118e14ad92d1dd8f0e089f1641120f59c1b998246920cfa1beec8549",
+          "changed_bytes": 12935
+        },
+        {
+          "layer": 5,
+          "tensor": "blk.5.ssm_out.weight",
+          "offset": 4692539552,
+          "original_sha256": "445271796562dcabd9e41d72e6ed8bba675c5f7079681b06449ae0a87e73fefa",
+          "applied_sha256": "034248a119f08b8e46b284addfa400fa99d12f3c8b3717ceff93d2aba072257a",
+          "changed_bytes": 12925
+        },
+        {
+          "layer": 9,
+          "tensor": "blk.9.ssm_out.weight",
+          "offset": 4876479904,
+          "original_sha256": "35f1d852bf2e581cac4bd74ee2a967dfa5ce6fa3587d6fbcd4f3a53d42107eaf",
+          "applied_sha256": "9dfbcd660944f013cfbc3ccd733f84b1b486eabe51c7f99f5d01811e4b743aca",
+          "changed_bytes": 12950
+        },
+        {
+          "layer": 10,
+          "tensor": "blk.10.ssm_out.weight",
+          "offset": 3828427296,
+          "original_sha256": "4870270c0e1d9fb2a6644bcce5cde8e52780b021d16ed24542f698f4494ff432",
+          "applied_sha256": "b2eaea2b29056085507c28e38220210aa97fb3f4a4e646fa23fbd43a25f057a7",
+          "changed_bytes": 12933
+        }
+      ],
+      "third_sha256": "8552d0413fe574cff10e7aaa1a36bd9bd14a904bb88f5416171ab73ca6e6102f",
+      "restored_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "started": "2026-12-07T15:24:47.598286+00:00",
+      "pid": 29208,
+      "exit_code": 0,
+      "finished": "2026-12-07T15:25:15.448474+00:00"
+    },
+    "ABLATION": {
+      "changes": [
+        {
+          "layer": 3,
+          "tensor": "blk.3.attn_output.weight",
+          "offset": 4476743712,
+          "original_sha256": "84f685e9154010b8e88da7c9f84465e989eb5d31f2704aa9e1a22c7cd29ca6e9",
+          "applied_sha256": "37357e118995039d3a962c97e8208586bd29480e848251c93e16db5a58e5cbda",
+          "changed_bytes": 12972
+        },
+        {
+          "layer": 4,
+          "tensor": "blk.4.ssm_out.weight",
+          "offset": 4647931296,
+          "original_sha256": "84cc418379258ed8174f9c4cc577bf9e15c035c394e47a489d7601c88c67fd94",
+          "applied_sha256": "37357e118995039d3a962c97e8208586bd29480e848251c93e16db5a58e5cbda",
+          "changed_bytes": 12916
+        },
+        {
+          "layer": 5,
+          "tensor": "blk.5.ssm_out.weight",
+          "offset": 4692539552,
+          "original_sha256": "445271796562dcabd9e41d72e6ed8bba675c5f7079681b06449ae0a87e73fefa",
+          "applied_sha256": "37357e118995039d3a962c97e8208586bd29480e848251c93e16db5a58e5cbda",
+          "changed_bytes": 12958
+        },
+        {
+          "layer": 9,
+          "tensor": "blk.9.ssm_out.weight",
+          "offset": 4876479904,
+          "original_sha256": "35f1d852bf2e581cac4bd74ee2a967dfa5ce6fa3587d6fbcd4f3a53d42107eaf",
+          "applied_sha256": "37357e118995039d3a962c97e8208586bd29480e848251c93e16db5a58e5cbda",
+          "changed_bytes": 12942
+        },
+        {
+          "layer": 10,
+          "tensor": "blk.10.ssm_out.weight",
+          "offset": 3828427296,
+          "original_sha256": "4870270c0e1d9fb2a6644bcce5cde8e52780b021d16ed24542f698f4494ff432",
+          "applied_sha256": "37357e118995039d3a962c97e8208586bd29480e848251c93e16db5a58e5cbda",
+          "changed_bytes": 12907
+        }
+      ],
+      "third_sha256": "2822c49db92672687495d81c4bb6c3618e1b7a44a485bfeea87e7c0363c594ff",
+      "restored_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "started": "2026-12-07T15:25:36.718399+00:00",
+      "pid": 12972,
+      "exit_code": 0,
+      "finished": "2026-12-07T15:26:03.461472+00:00"
+    },
+    "RANDOM": {
+      "changes": [
+        {
+          "layer": 20,
+          "tensor": "blk.20.ssm_out.weight",
+          "offset": 3202516000,
+          "original_sha256": "1a802d37682ea8ad0a32bc9761c96914aad67128e86a3697b80575493403e5f5",
+          "applied_sha256": "23d0abe2ef633632716e3f614ac7f1cefec4ea7b03f57f9c46d6abf3bd7b426b",
+          "changed_bytes": 12903
+        },
+        {
+          "layer": 21,
+          "tensor": "blk.21.ssm_out.weight",
+          "offset": 3240657952,
+          "original_sha256": "2058de326647580e31cc4364895e40b7458bf8e62966ea5db6321fbfa035e0a5",
+          "applied_sha256": "e234395629f80e2b6b88617bd4fe347623b31377bca829b7291575d706b4ed77",
+          "changed_bytes": 12911
+        },
+        {
+          "layer": 27,
+          "tensor": "blk.27.attn_output.weight",
+          "offset": 4346873376,
+          "original_sha256": "9effbf3720cdd763eefefd1e8eafebb54ad9b7a85e7189d88266354488a956b6",
+          "applied_sha256": "357ae3a9c308c32c5b1b329df905c662a37aa53692a407f989905aa822b26429",
+          "changed_bytes": 12922
+        },
+        {
+          "layer": 34,
+          "tensor": "blk.34.ssm_out.weight",
+          "offset": 1469078432,
+          "original_sha256": "4ee751d5c9894331ca67023d166842136cf908bf6f1c56aec2213b4eaaaaa0c8",
+          "applied_sha256": "606a365654048e8b5bddb66d8dd5912783419cc90e403f6e32b5d51390cae45b",
+          "changed_bytes": 12932
+        },
+        {
+          "layer": 38,
+          "tensor": "blk.38.ssm_out.weight",
+          "offset": 4590106400,
+          "original_sha256": "9a197ff31d2541343153d2824358148932a24db3f7e7f06396ac6c7abc23d086",
+          "applied_sha256": "23e1bc7350dbfab523f240654779274c4f442964271e4f2e4685e176f12229d5",
+          "changed_bytes": 12970
+        }
+      ],
+      "third_sha256": "f3bc55488785d23ee1c8289df212aa2e65a97ec98105fe89f2797b0b33e2a29e",
+      "restored_sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "started": "2026-12-07T15:26:24.706481+00:00",
+      "pid": 25424,
+      "exit_code": 0,
+      "finished": "2026-12-07T15:26:52.120107+00:00"
+    }
+  },
+  "summary": {
+    "primary_changes": {
+      "AGREEMENT": 0,
+      "ABLATION": 1,
+      "RANDOM": 0
+    },
+    "independent_changes": {
+      "AGREEMENT": 0,
+      "ABLATION": 1,
+      "RANDOM": 0
+    },
+    "denominator": 20,
+    "primary_strictly_higher": false,
+    "independent_strictly_higher": false,
+    "token_id_agreements": 80,
+    "change_agreements": 60,
+    "disagreements": 0
+  },
+  "records": [
+    {
+      "prompt_id": "e01",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 17.7978458404541,
+          "runner_up_logit": 17.559804916381836,
+          "logits_sha256": "54b89bf69f8a85143113744d5d3e709a1c10d7d492ff127cea2c77db66a9b596"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 17.891422271728516,
+          "runner_up_logit": 17.577285766601562,
+          "logits_sha256": "dd4a390faa6d318a417821560189f3612f6aca766ef018a77bbb739b587d5ef4"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 17.847488403320312,
+          "runner_up_logit": 17.5714111328125,
+          "logits_sha256": "701f903de5df32a3dea802559962e23508d85a1b2cdfbd792706abcafd5ea6db"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 17.81342887878418,
+          "runner_up_logit": 17.59953498840332,
+          "logits_sha256": "bc7692cbc40b4c977a28188d56e9122d808d482919b626e65878f1c16137666c"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e02",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 19.616912841796875,
+          "runner_up_logit": 17.842636108398438,
+          "logits_sha256": "34ce750b3beb9ff2a9fd20b1fbe50f0387b0f43315e6e881c1ac1040335b9704"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.64664649963379,
+          "runner_up_logit": 18.10076904296875,
+          "logits_sha256": "d0f8e1dfe0c1967fe384322ab9e4a7f4d752528fed9bcd8d4d7a571d0ff87431"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 19.47037124633789,
+          "runner_up_logit": 18.010530471801758,
+          "logits_sha256": "ab6be071aa871996845c7289a3da49f68868d9306425bfc951c0ce02c540ad5e"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 19.532400131225586,
+          "runner_up_logit": 17.768369674682617,
+          "logits_sha256": "637939a6dd6c4dce8d8a674b9a53d21afdb149c20def9ae29f47d13b1f446a21"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e03",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 20.86182403564453,
+          "runner_up_logit": 19.31897735595703,
+          "logits_sha256": "b74621e1fbc4c8ba0a8dee840ec20eb3d5c2ef1aa7308b7b1094d1a59228290d"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 21.003883361816406,
+          "runner_up_logit": 19.675371170043945,
+          "logits_sha256": "408a8d1261ec981e755368bddb389e96cfcf5f82482fe7b2da919477f3d95d81"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 20.88705825805664,
+          "runner_up_logit": 19.470458984375,
+          "logits_sha256": "12079f2d516d0ced174bf826d6eab374590099d5f81989d9a6227d92cfcdd7e6"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 21.115999221801758,
+          "runner_up_logit": 18.789297103881836,
+          "logits_sha256": "565b932b6ac03ce398e5e2a077059f89d82ad37dcfc670d44aed352c65f06881"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e04",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 18.564453125,
+          "runner_up_logit": 15.790873527526855,
+          "logits_sha256": "be9b787bc21016e32d09d44fd5ba08c1fb62b1e92ed957cd3fdf4fb830fab70f"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.012086868286133,
+          "runner_up_logit": 15.10789680480957,
+          "logits_sha256": "7264eb08fb1d272d7747101992abc2407ba9f3a1419f4bb0a64713205a742bdb"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 18.832914352416992,
+          "runner_up_logit": 15.13306999206543,
+          "logits_sha256": "941426a11eecbe06905c958eaa8c40f5d95cd94b2cb891a7c2c24fd297efcb09"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 18.686603546142578,
+          "runner_up_logit": 15.698552131652832,
+          "logits_sha256": "02ef609ebe0f561f757cdf0651e56ff22045ea9d414123ef3523222317929d7a"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e05",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 20.768152236938477,
+          "runner_up_logit": 18.519838333129883,
+          "logits_sha256": "0d8d2d0c1a881475e1f80e7ae5fa8a467fd2baeae04f660076b728129665f037"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 20.772075653076172,
+          "runner_up_logit": 18.65642547607422,
+          "logits_sha256": "df24c4f2dc263d98ceb0bc38efd5b6685d169bcb7e40d7ae2dc2bc136ff00f7e"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 20.860124588012695,
+          "runner_up_logit": 18.663055419921875,
+          "logits_sha256": "381cfe88a4a2a4b8660acfe7c6333ccfd9467e15a0aecc5abded22ebfea0bc9c"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 20.780776977539062,
+          "runner_up_logit": 18.674163818359375,
+          "logits_sha256": "125042d66f74d4da157725de3091f7a522c754ece7d9eaf26eed0eb1a161deac"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e06",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 18.706504821777344,
+          "runner_up_logit": 16.42040252685547,
+          "logits_sha256": "ab22f64cbf1fe6180d94666867e449d4dc7753232799075eee3ce033fdc7113b"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 18.84886932373047,
+          "runner_up_logit": 16.682979583740234,
+          "logits_sha256": "eabdec126a2dda996e4c1661eee10721f98fc885256dfe211fb70915e2c88234"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 18.483919143676758,
+          "runner_up_logit": 16.53586769104004,
+          "logits_sha256": "6fb679d5a2f9d16b2086783f56f895995352384d3caa95e617208dd2ac6c5f12"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 18.68204689025879,
+          "runner_up_logit": 16.49190902709961,
+          "logits_sha256": "9e29c713fcddf086e0b8b897c32beeaa597681d9d59d2fc3c96fb0a82144728f"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e07",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 21.576805114746094,
+          "runner_up_logit": 18.72650909423828,
+          "logits_sha256": "a971e229b719a0c55dcf3d996ceb7f4986e1081ba1948b943bc614e477194ffa"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 21.545921325683594,
+          "runner_up_logit": 18.583763122558594,
+          "logits_sha256": "556330b491819c23e10bd408585dfb88dfa7bccb7a345c46fd67827428c6ac39"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 21.67882537841797,
+          "runner_up_logit": 18.692794799804688,
+          "logits_sha256": "85fb7c6e20cb660ba6f9f26d6238ca49005f010d66713d4be7bc4a8f162b3f90"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 21.57019805908203,
+          "runner_up_logit": 18.676881790161133,
+          "logits_sha256": "4ea805ba04a97bee4ebb601d9b6676bf77a305e6b21fa60d7cda3d4dd098a9a6"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e08",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 21.701059341430664,
+          "runner_up_logit": 18.557289123535156,
+          "logits_sha256": "1a7ed4bd3a2657dea9bdb774dc060679a8f6ea79e8afc70bb158c63c9d5e5650"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 21.649169921875,
+          "runner_up_logit": 18.532657623291016,
+          "logits_sha256": "392bc56a6354dce24b3f192161951e4d099dd7271d65439b6eaec06d0b941690"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 21.883159637451172,
+          "runner_up_logit": 18.617570877075195,
+          "logits_sha256": "dc6f6e7eeaeaece912eb5bb2b86f11b0132ebe50a26356975bc8b899b7435d15"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 21.68145751953125,
+          "runner_up_logit": 18.532678604125977,
+          "logits_sha256": "ed989c85b0bd3ac9c34d8607863664234936b7426cdd8ca08e2100ddcc276df4"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e09",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 17.410324096679688,
+          "runner_up_logit": 17.27752685546875,
+          "logits_sha256": "e201b13c0ad9946085bb903f6334b8a2bb22783f62a80afe9455d5477fbe170f"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 17.355960845947266,
+          "runner_up_logit": 17.302385330200195,
+          "logits_sha256": "c91ca9cb32d38e8f86dd988110a119404dcce47db3618fab2ef32c90dc9953a5"
+        },
+        "ABLATION": {
+          "top_id": 21708,
+          "logit": 17.25826072692871,
+          "runner_up_logit": 17.235923767089844,
+          "logits_sha256": "b46f116d6687c05f768ceae55640febd9fdae627a43641e0a774a78d0ccabb06"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 17.53545570373535,
+          "runner_up_logit": 17.334659576416016,
+          "logits_sha256": "7ed89840993f04ba73d0006b8cae99f5766208a07cbfe5ea6aedb3c997daee76"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": true,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 21708,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": true,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e10",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 18.835956573486328,
+          "runner_up_logit": 15.668834686279297,
+          "logits_sha256": "521c7acae3230c45b94af69c54bcb7b485decd80c138dcdae8764fa76f014354"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.652080535888672,
+          "runner_up_logit": 16.479814529418945,
+          "logits_sha256": "e596be084f8551553ef0033caf3e74c2fbca65772a75d4ea3bcf530d9c1f37d5"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 18.85283660888672,
+          "runner_up_logit": 15.865635871887207,
+          "logits_sha256": "2147647359c2a91d7a0b770e1dad4ad2ea17372b054bafe44e0c6705b5de056a"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 18.885868072509766,
+          "runner_up_logit": 15.707063674926758,
+          "logits_sha256": "77d50aa6f756f6a2192f43fb74684b7a8a4faf1dedbc46f9463cb07c1877c7da"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e11",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 19.604015350341797,
+          "runner_up_logit": 19.073545455932617,
+          "logits_sha256": "79c3976311d39b3abd4cfc6f4349d34f75b2749d90cfad3663f397f07bad5718"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.647441864013672,
+          "runner_up_logit": 19.163516998291016,
+          "logits_sha256": "b626baaf075214dd1158a8d6bc4ba7c8dc116dcf6d724bac690a0d8b3cc3d38a"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 19.58570098876953,
+          "runner_up_logit": 19.09833335876465,
+          "logits_sha256": "874adbdff0f4e77e7f2d78e2d2471a7f92b81b28535439712f934ceb07a9fbde"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 19.59762954711914,
+          "runner_up_logit": 19.02796745300293,
+          "logits_sha256": "9c55ecda2f1bbb083431de1689c1b83fecc349d1d01491e5dc823ad18c74541c"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e12",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 19.770244598388672,
+          "runner_up_logit": 18.564769744873047,
+          "logits_sha256": "95d48828a90da691bb8d2e548c85018ae61717f54cd966477ec945038db71eac"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.867931365966797,
+          "runner_up_logit": 18.509567260742188,
+          "logits_sha256": "4e122d50bf5e2921343d01c797b810c41d428385847d108ee25e1f884ea78389"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 19.592283248901367,
+          "runner_up_logit": 18.34874725341797,
+          "logits_sha256": "52e03b7dc4a2a736e77e8fc3c8c76058ce87725c9f3c6a56b948eb7d67f95762"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 19.673316955566406,
+          "runner_up_logit": 18.276630401611328,
+          "logits_sha256": "67048516fc2b5f2983361885ad3da269984832891278c84157c8658f020f2ab9"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e13",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 19.881526947021484,
+          "runner_up_logit": 17.126352310180664,
+          "logits_sha256": "67816686f4344b6b4ade45a45a0b9d0d9507c33bed77058afc2ea2c941d3a934"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.87378692626953,
+          "runner_up_logit": 16.8525447845459,
+          "logits_sha256": "7200842295293b524e792f47484ebf30898053c71a71e9b5e981f603b9d46c47"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 19.853639602661133,
+          "runner_up_logit": 16.81340789794922,
+          "logits_sha256": "a52523347f5fb42e8d2a482d634c20968419e320adebf95c6068930f8e111b9d"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 19.961746215820312,
+          "runner_up_logit": 17.143537521362305,
+          "logits_sha256": "f30af5a48a5142a339f6e55e3a2af4205ac9e295bef2a6e66035d2c39543ef15"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e14",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 20.46055793762207,
+          "runner_up_logit": 15.986875534057617,
+          "logits_sha256": "7493eabb6b6d1362b0fab687dbe3aa9b3993b7a5ce1ce0a5ce8fcb66fc921cae"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 20.27302360534668,
+          "runner_up_logit": 15.807729721069336,
+          "logits_sha256": "0eb133d3165de0ac50550d4b9447389ce8aa142c00771044e091c5c1028a8274"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 20.221050262451172,
+          "runner_up_logit": 15.593449592590332,
+          "logits_sha256": "0edfb56ac308ec61f6706202d84437dc9522f504415c523a4b2eaaccbe004bd6"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 20.398099899291992,
+          "runner_up_logit": 15.84046745300293,
+          "logits_sha256": "eaed59a4542f0976502bdc76625ab23d4e0e2fcdd3aeee5053995e78cc8dc3ea"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e15",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 21.196029663085938,
+          "runner_up_logit": 18.635828018188477,
+          "logits_sha256": "197bf04dbf1aecbe2b0e685f48bebb68286735927cb0e560ded5691e6de30530"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 21.116771697998047,
+          "runner_up_logit": 18.700841903686523,
+          "logits_sha256": "ce45c2b82467838efc4f5d124ad298d3f3479f1517e6b9792cec3f3c54d555bc"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 21.387393951416016,
+          "runner_up_logit": 19.00798797607422,
+          "logits_sha256": "8f6b3fd7a132f445b765fc1182ad605c3b85f504324d098ba0e924c480aaf113"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 21.151277542114258,
+          "runner_up_logit": 18.924537658691406,
+          "logits_sha256": "bd3af155db09ee7fa1024b2f23e0fbe23f398cdcf045db8724cb9db09f2fd85b"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e16",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 18.51324462890625,
+          "runner_up_logit": 17.4541072845459,
+          "logits_sha256": "b06d135f8b77f64fbf1ca79650a0e3e55ed2873a906b14c679c1fab14ea8cbff"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 18.40770721435547,
+          "runner_up_logit": 17.234676361083984,
+          "logits_sha256": "8be7fa9ccdfee6f7bb7f8b06ef6daca17dd5b60e2cca9db01b9b589a10b39f27"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 17.978313446044922,
+          "runner_up_logit": 16.913406372070312,
+          "logits_sha256": "632936c8e31d69d37fa6825b5d28075da6964813873a69faed883d5dfed3d935"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 18.418991088867188,
+          "runner_up_logit": 17.348690032958984,
+          "logits_sha256": "6f10591f5c9eb6b02bbf2ded01abd505d1b6d9b3154a7264fa41afcefa4569a5"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e17",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 22.183515548706055,
+          "runner_up_logit": 18.205699920654297,
+          "logits_sha256": "3fc6b48d386a395777f97077368b67367ad4d20a65b477d7b3a00de6f63f70b1"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 22.322921752929688,
+          "runner_up_logit": 18.473421096801758,
+          "logits_sha256": "92ef8998f4dcd229f8a8cd638d9a6c3a4f1b4dafb4435ef29397ed0864e9aad3"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 22.026432037353516,
+          "runner_up_logit": 18.555809020996094,
+          "logits_sha256": "bd95995a4c3cbcd0d01b3a85c48cad413e7de4db99109d660a5fad5e8644d999"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 22.13943099975586,
+          "runner_up_logit": 18.22517204284668,
+          "logits_sha256": "5b651098eb64367c449af327afa86fc7896c5816c33c735f2c1d3a959de90b03"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e18",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 19.570728302001953,
+          "runner_up_logit": 14.348318099975586,
+          "logits_sha256": "301dfacb6af30053a31d088545858854c6c3b24ca9a85ba99a44c59132a7b564"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.703283309936523,
+          "runner_up_logit": 14.176528930664062,
+          "logits_sha256": "2fea31d5ba7d28fc0b6b45948271df1d5becc52d6dea8dda1c78c6f3db3bfba4"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 19.625099182128906,
+          "runner_up_logit": 14.277849197387695,
+          "logits_sha256": "95c54d5221ab9918045254a7b0fad4f74164fa14ca843f6be02096368293bb4b"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 19.69573402404785,
+          "runner_up_logit": 14.620834350585938,
+          "logits_sha256": "c59251e3b43978ff227f589b056c9cc84da7edd6481e4e84f1b00eeee468677f"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e19",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 19.357988357543945,
+          "runner_up_logit": 17.71080207824707,
+          "logits_sha256": "67b215cac77aa4077a6fdf53237d73953d460073affa21b90e6d210990d8fb3d"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 19.344316482543945,
+          "runner_up_logit": 17.605350494384766,
+          "logits_sha256": "155317066e13f63e118b2436a3d15c3a04c72833e9b0dbd25ccc66c6308f7ecb"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 19.65033531188965,
+          "runner_up_logit": 17.566394805908203,
+          "logits_sha256": "63920c88bb327a663608ef4807b768513693574732435d3db8638424fa50efe2"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 19.1767578125,
+          "runner_up_logit": 17.592599868774414,
+          "logits_sha256": "f9566c80ad68cedf25edb17f97b0f67811c74ded6581ebd99d096e2627d57cc1"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    },
+    {
+      "prompt_id": "e20",
+      "predictions": {
+        "BASE": {
+          "top_id": 271,
+          "logit": 18.806211471557617,
+          "runner_up_logit": 16.25405502319336,
+          "logits_sha256": "c037e98058d2a16bd64229e02dd641d21c2a1c528bf1c9b1a02bdf5aceb75b59"
+        },
+        "AGREEMENT": {
+          "top_id": 271,
+          "logit": 18.904193878173828,
+          "runner_up_logit": 16.0333194732666,
+          "logits_sha256": "1a91e15eb1e79ba68afde96b6870bb0a636e1a562c746305233381ecdde30209"
+        },
+        "ABLATION": {
+          "top_id": 271,
+          "logit": 18.943204879760742,
+          "runner_up_logit": 16.033321380615234,
+          "logits_sha256": "97623b057c0124c2c2aae64f97c72b67dfa71385e65794b09edaac8b50e68688"
+        },
+        "RANDOM": {
+          "top_id": 271,
+          "logit": 18.673992156982422,
+          "runner_up_logit": 16.110546112060547,
+          "logits_sha256": "964787d6775a63b359a38c4c5b0b1ec6c3853ad43db7c8b6f9b4ca7062fdfc19"
+        }
+      },
+      "changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      },
+      "independent_top_ids": {
+        "BASE": 271,
+        "AGREEMENT": 271,
+        "ABLATION": 271,
+        "RANDOM": 271
+      },
+      "independent_changed": {
+        "AGREEMENT": false,
+        "ABLATION": false,
+        "RANDOM": false
+      }
+    }
+  ]
+}
