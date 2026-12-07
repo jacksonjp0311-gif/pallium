@@ -13,3 +13,47 @@ For zero-based block i, `python -m pallium measure` compared `l_out-(i-1)` with 
 Across 39 measured blocks, prompt-to-prompt SD ranged from 1.0504° at block 27 to 7.1973° at block 4. The median block SD was 2.3533°. At block 4, prompt `p02` reached 45.4418°. No stability threshold was specified, so this spread is descriptive. No rotations, weight edits or controls were performed.
 
 `measurements.json` gives every angle and per-block statistics in radians and degrees at the CLI’s reported precision. See [capture notes](CAPTURE.md) for details.
+
+## Reverse and Sensitivity — Open
+
+**2026-12-07 · 39 layers · 20 prompts · 780 adjacent residual pairs**
+
+**Agreement set (zero-based layers) — 3, 4, 5, 9, 10.** The reverse search accepted 969 of 25,740 candidates across 32 of 780 prompt-layer pairs. Eight layers had at least one accepted match.
+
+All 800 original capture hashes matched. Replaying the forward measurement reproduced both the original report and `measurements.json` byte for byte. We used the original float32 vectors and computed `angle_sensitivity` independently for each pair with the package default ε = 0.0001.
+
+Under the [frozen protocol](docs/REVERSE_PROTOCOL.md), each search targeted the recorded angle in radians and the measured norm of the residual update. The context ended at the measured layer output and included up to eight preceding outputs from the same prompt. The package uses the last vector as its anchor. Each call tested that vector and 32 noise candidates with seed 42. Acceptance required an angle error ≤ 0.05 rad and a relative magnitude error ≤ 0.10.
+
+We ranked layers by mean sensitivity across all 20 prompts. For reverse confidence, we took the best accepted confidence per matched prompt and averaged those values within each layer. Layers without a match have no confidence rank. Each top quartile includes ranks 1–10 (39 divided by four, rounded up), including cutoff ties. All eight ranked reverse layers qualified.
+
+### Top layers by sensitivity
+
+| Rank | Layer | Mean sensitivity |
+| ---: | ---: | ---: |
+| 1 | 1 | 0.267590 |
+| 2 | 2 | 0.266586 |
+| 3 | 3 | 0.216203 |
+| 4 | 6 | 0.191066 |
+| 5 | 7 | 0.186044 |
+| 6 | 5 | 0.179850 |
+| 7 | 8 | 0.179602 |
+| 8 | 4 | 0.177911 |
+| 9 | 9 | 0.172108 |
+| 10 | 10 | 0.161583 |
+
+### Reverse matches by confidence
+
+| Rank | Layer | Mean best confidence | Matched prompts out of 20 | Accepted candidates |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 9 | 0.935572 | 3 | 95 |
+| 2 | 19 | 0.839042 | 1 | 32 |
+| 3 | 10 | 0.829366 | 7 | 224 |
+| 4 | 3 | 0.826289 | 2 | 35 |
+| 5 | 4 | 0.796539 | 2 | 64 |
+| 6 | 11 | 0.752089 | 9 | 272 |
+| 7 | 5 | 0.558220 | 6 | 183 |
+| 8 | 12 | 0.491229 | 2 | 64 |
+
+[Raw rankings and per-pair matches](rankings.json) include all 39 layers. The remaining 31 layers had zero accepted candidates.
+
+**The HOLD remains in effect.** The unrestricted [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed) has not been run. The earlier restricted affine comparison was separate. This analysis made no model edits.
