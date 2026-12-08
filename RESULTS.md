@@ -207,3 +207,42 @@ Each block was tested alone on the same 40 ranking prompts. Each recovered direc
 Both independent scorers agreed on all 1,640 ranking and 80 test token IDs, decoded bytes and whitespace flags. They agreed on the raw and qualifying decisions for all 1,600 ranking and 60 test comparisons, the full ranking and the strict comparison. All 1,900 intervention checks passed. The [raw ranking and comparison](nonws_ranking_test.json) includes per-prompt results and logit hashes.
 
 The preregistered non-whitespace criterion was **met** on the held-out set. **The paper’s HOLD remains until the Section 4 criterion is met on held-out data.** This test did not assess correctness or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Triadic Angular Ranking Test — Open
+
+**2026-12-08 · The triadic selection did not outperform both controls.** The [preregistered comparison](docs/PRE_REG_TRIADIC_ANGULAR.md) required strictly more non-punctuation changes than each control on 20 new held-out prompts. A tie with either control fails.
+
+| Test condition | Zero-based destinations | Non-punctuation | Non-whitespace | All changes |
+| --- | --- | ---: | ---: | ---: |
+| Triadic angular | 3, 4, 5, 9, 19 | 0/20 | 0/20 | 1/20 |
+| Prior non-whitespace positions | 11, 15, 21, 22, 36 | 0/20 | 1/20 | 11/20 |
+| Random placement | 2, 8, 14, 29, 39 | 1/20 | 4/20 | 4/20 |
+
+The only triadic change, on `z19`, replaced one newline with two. The prior placement’s one non-whitespace change was a double quote with a leading space. Random placement produced two question marks, an equals sign with a leading space and the word “equals” with a leading space. Only the last of these, on `z03`, qualified.
+
+All counts compare the unique top token ID with the fresh unmodified reference. The primary count excludes tokens made solely of spaces, line feeds, tabs or punctuation, including an equals sign preceded by a space. Each arm ran in a fresh process. All three interventions applied the same five selected directions in ascending source order to ascending destinations at 4× the live local update norm. The prior control retained its five positions and received the current vectors.
+
+### Eligible layers and scores
+
+Only **8 of 40** layers had accepted layer-specific reverse matches. Exact replay recovered the winners at 11, 12 and 19 and reproduced the five saved vectors at 3, 4, 5, 9 and 10 byte for byte. Layer 0 had no input pair in the original search. Layers 1–2, 6–8, 13–18 and 20–39 had no accepted matches. Scores for those 32 layers are undefined. They were excluded from ranking.
+
+The [selection commit](https://github.com/jacksonjp0311-gif/pallium/commit/b07b67274a7afc3b8ad2d6894bc756590c0ae93d) froze the top five in rank order **19, 3, 4, 5, 9** and the random draw before any test prefill.
+
+Only layer 19 had a nonzero product (1.0). Six layers had zero qualifying changes in the fixed 4× pass. Layer 4 had one qualifying change and a normalized angular score of zero. The seven zero products tied, so the preregistered lower-index rule selected 3, 4, 5 and 9 for the remaining four places.
+
+The ranking run began December 7 and finished December 8 in the original process. Each eligible layer used its own direction on the same 40 ranking prompts. A is the normalized non-whitespace count at 4×. B rewards a lower first factor with any non-whitespace change across the 40 prompts in a separate sweep at 1.25×, 1.5×, 2×, 3× and 4×. A dash indicates no observed change on that grid. C rewards a lower mean absolute cosine against the seven other directions. We multiplied the three normalized scores before rounding and broke ties by lower layer index.
+
+| Rank | Layer | Count at 4× | First factor | Mean absolute cosine | A | B | C | Product |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 19 | 2/40 | 1.25× | 0.318428 | 1.000000 | 1.000000 | 1.000000 | 1.000000 |
+| 2 | 3 | 0/40 | — | 0.557803 | 0.000000 | 0.000000 | 0.073949 | 0.000000 |
+| 3 | 4 | 1/40 | 1.25× | 0.576919 | 0.500000 | 1.000000 | 0.000000 | 0.000000 |
+| 4 | 5 | 0/40 | 1.25× | 0.495412 | 0.000000 | 1.000000 | 0.315318 | 0.000000 |
+| 5 | 9 | 0/40 | 1.25× | 0.443548 | 0.000000 | 1.000000 | 0.515957 | 0.000000 |
+| 6 | 10 | 0/40 | 1.25× | 0.518139 | 0.000000 | 1.000000 | 0.227397 | 0.000000 |
+| 7 | 11 | 0/40 | 1.25× | 0.532788 | 0.000000 | 1.000000 | 0.170724 | 0.000000 |
+| 8 | 12 | 0/40 | 1.5× | 0.515720 | 0.000000 | 0.000000 | 0.236755 | 0.000000 |
+
+The [raw results](triadic_angular_ranking_test.json) include all 64 pairwise absolute cosines, unrounded scores, sweep counts and individual predictions. Independent calculation of the matrix agreed within 10⁻¹². The separate 4× passes agreed on 320/320 top IDs. Both scorers agreed on all 1,960 ranking and 80 test IDs, decoded bytes and classifications, all 1,920 ranking and 60 test change comparisons, the first observed factors and the strict test comparison. All 2,220 intervention checks passed.
+
+The preregistered non-punctuation criterion was **not met** on the held-out set. **The HOLD remains until the preregistered criterion is met on held-out data.** This experiment did not assess correctness or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).

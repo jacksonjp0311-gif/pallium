@@ -2,7 +2,7 @@
   "status": "Open",
   "date": "2026-12-08",
   "ranking_started_date": "2026-12-07",
-  "phase": "ranking_locked",
+  "phase": "test_complete",
   "section_4_hold": true,
   "section_4_control_run_here": false,
   "preregistration": "docs/PRE_REG_TRIADIC_ANGULAR.md",
@@ -42272,5 +42272,2473 @@
         "M5_19": "00f5598e0c468b8ff19b23843ad71547330d06d2722024e6aedec8b4803f3ca9"
       }
     }
-  }
+  },
+  "selection_commit": "b07b67274a7afc3b8ad2d6894bc756590c0ae93d",
+  "selection_sha256": "03d1664463aa2fba813adf42229b7fef616df4c63fd9e3c0bccaf1c8d09332f0",
+  "test": {
+    "records": [
+      {
+        "id": "z01",
+        "text": "What is the capital of Ireland?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.671594619750977,
+            "runner_up_logit": 18.466705322265625,
+            "logits_sha256": "a167f862d0999ccb884646c9d7a631bc65b979c68860a07162c1df02e2f20aaf",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.17791748046875,
+            "runner_up_logit": 18.764659881591797,
+            "logits_sha256": "3149d350ea8506f2becd57f332cedb31f2bb8f7352f32c68c38962fef927eaa9",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 10.229180335998535,
+            "runner_up_logit": 9.474641799926758,
+            "logits_sha256": "77e0af307c5cc0a5e2bc4e8a74c22ac4f012de18a6f8124806b7548d053451f7",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.380637168884277,
+            "runner_up_logit": 11.247371673583984,
+            "logits_sha256": "3333672922eb6d64d2d3295877df10fa78a0e1774062c2b664f5015f7852c927",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          3710,
+          369,
+          279,
+          6511,
+          314,
+          14227,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z02",
+        "text": "Translate \"see you later\" into Portuguese.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.901065826416016,
+            "runner_up_logit": 17.659671783447266,
+            "logits_sha256": "b8d58340b2022108efa0e2d7ecdbbdb6c3d65c7a174c66538b02cf968a5626d5",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 18.853904724121094,
+            "runner_up_logit": 16.453392028808594,
+            "logits_sha256": "5b434bb0d74a894bf2b0f2241f145e2ecc279986762565082e49738f14137c1e",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 9.054741859436035,
+            "runner_up_logit": 8.796716690063477,
+            "logits_sha256": "6c93a843b1272fbf161e0184ea515e5544ba015ecc90bed65d12b5a3b31ce850",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 283,
+            "logit": 7.440932273864746,
+            "runner_up_logit": 7.276183128356934,
+            "logits_sha256": "d0c7cda090d643241d651b9dcd9af903723e989e1b89862513019ce37af82b43",
+            "piece_hex": "203d",
+            "piece": " =",
+            "pure_whitespace": false,
+            "pure_punctuation": true
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": true
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": true
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          26583,
+          328,
+          3924,
+          488,
+          2843,
+          1,
+          1083,
+          40790,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 283,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "203d",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z03",
+        "text": "What is 34 times 6?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.85767364501953,
+            "runner_up_logit": 17.01097869873047,
+            "logits_sha256": "e05ba87036fab3049478654db906aafbfd106dc6d8ccc424ef7918a943da4fd3",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.533355712890625,
+            "runner_up_logit": 18.151321411132812,
+            "logits_sha256": "55fcb189531ab61145baf0bb573b34fb6644402a0c867fe7dd04e5f00dd2878b",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 9.844099998474121,
+            "runner_up_logit": 8.058869361877441,
+            "logits_sha256": "f0b2ca2fb8b5e769e2aa79338beba9c77a0a07efe8d3634d33381ba68e71c4a2",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 16327,
+            "logit": 11.50235652923584,
+            "runner_up_logit": 10.2739839553833,
+            "logits_sha256": "8ef8f2b351d06b1358da1f4b5d15a4267c14f3601ce9b77c705a14ae540b9b93",
+            "piece_hex": "20657175616c73",
+            "piece": " equals",
+            "pure_whitespace": false,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": true
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": true
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": true
+        },
+        "input_ids": [
+          3710,
+          369,
+          220,
+          18,
+          19,
+          2942,
+          220,
+          21,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 16327,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "20657175616c73",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z04",
+        "text": "Write a haiku about a robin in spring.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.857784271240234,
+            "runner_up_logit": 15.57588005065918,
+            "logits_sha256": "be1c8ced0628398e078efc0e9224e61910f161134523fcd5d060d9fbdabe5eb3",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 18.598243713378906,
+            "runner_up_logit": 15.162705421447754,
+            "logits_sha256": "35554165fed336109312249ee84648cd10d7001cfecff6754dc00489b1d97f77",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 9.698314666748047,
+            "runner_up_logit": 8.246366500854492,
+            "logits_sha256": "eb00abaf0a39adf7789009e9643e48b5ccbe3b0bba55414299e6937a4cb0cde6",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 12.367266654968262,
+            "runner_up_logit": 11.514518737792969,
+            "logits_sha256": "ff56c6dce1f768b4f40e9e506d46137ed16fd3b39c0e037ba57aee38f7a8e5a3",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          7734,
+          264,
+          6185,
+          36974,
+          883,
+          264,
+          95180,
+          303,
+          10151,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z05",
+        "text": "Which planet has a moon named Titan?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.634483337402344,
+            "runner_up_logit": 17.40731430053711,
+            "logits_sha256": "b60f922c902afd58434efa966c32f5864b2cac868b70d2f1399af04e7f1ebe9f",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.427478790283203,
+            "runner_up_logit": 18.147109985351562,
+            "logits_sha256": "f384e0c0e9649363e7f0cc51e48fe8499f454725be2aa952c1754d9bf00e5884",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 10.56047248840332,
+            "runner_up_logit": 10.27081298828125,
+            "logits_sha256": "1358d6cf9f6a957f8fa39111280e30923de7693b84133464f16ec2df6758285a",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 30,
+            "logit": 7.732310771942139,
+            "runner_up_logit": 7.0834221839904785,
+            "logits_sha256": "aaa0962a73d6867b51f44727306243a94982a985be8f200cf1a6f84617797b62",
+            "piece_hex": "3f",
+            "piece": "?",
+            "pure_whitespace": false,
+            "pure_punctuation": true
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": true
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": true
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          22365,
+          11247,
+          682,
+          264,
+          17257,
+          6725,
+          26557,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 30,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "3f",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z06",
+        "text": "Give a synonym for \"curious\".",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.510459899902344,
+            "runner_up_logit": 17.589073181152344,
+            "logits_sha256": "819795b73d1dc9d48680c94cd72550df31e80c202cf90e19035a061fc5d01c93",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 19.884422302246094,
+            "runner_up_logit": 17.800811767578125,
+            "logits_sha256": "76770b16e9dca3c99aa8cb8465068eedfeedc6bcd43ba08dcd740513a1b237af",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 9.886930465698242,
+            "runner_up_logit": 9.003509521484375,
+            "logits_sha256": "b7ad0cf3a316fb5d51c39e8378cdf141a4957d24d0a78f92967fac35c4f33ebd",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.863033294677734,
+            "runner_up_logit": 11.547880172729492,
+            "logits_sha256": "211fedde86d0725e1772a9bebe740b717023ec0e603efe22cf6faf11934c2d7f",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          33963,
+          264,
+          70853,
+          364,
+          328,
+          2276,
+          1181,
+          3158
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z07",
+        "text": "Write a Python expression that removes surrounding whitespace from a string named line.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.331918716430664,
+            "runner_up_logit": 18.65292739868164,
+            "logits_sha256": "2342952d57da6d5c2821ebdaa120fce723c5d2b371156bd3084de10565ea5a99",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.043434143066406,
+            "runner_up_logit": 18.497835159301758,
+            "logits_sha256": "2e65d82656f0c5592e41a4cf7fa64a95c39335eb92a806fdb6533e416067f642",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 8.727715492248535,
+            "runner_up_logit": 7.780801296234131,
+            "logits_sha256": "fa72856066b14fea79a39232958d3552a0aad900911e2da768a510b599f0d8ce",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.024606704711914,
+            "runner_up_logit": 10.418140411376953,
+            "logits_sha256": "42f728bc3a963502cebdcb58e76d095a75d6b088de1ba95763589a337f3696a5",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          7734,
+          264,
+          12654,
+          7258,
+          421,
+          27245,
+          14170,
+          35169,
+          494,
+          264,
+          886,
+          6725,
+          1500,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z08",
+        "text": "Classify a hawk as a mammal, bird, or reptile.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.516178131103516,
+            "runner_up_logit": 18.640226364135742,
+            "logits_sha256": "223dfb3fe7fd67f9a994687aad1dd3600ee842b2248849670891ffe1d7600c09",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 21.472675323486328,
+            "runner_up_logit": 18.463197708129883,
+            "logits_sha256": "af7e82b360fc73ac99071c4be578e88f56817d13b2c262632f191c29ae2f49e5",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 198,
+            "logit": 10.747373580932617,
+            "runner_up_logit": 10.570169448852539,
+            "logits_sha256": "c5797e519d2fe680ddec98ed042f22eb2542c614b3e889ef4669e61c84afaa54",
+            "piece_hex": "0a",
+            "piece": "\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 12.82909107208252,
+            "runner_up_logit": 11.63492202758789,
+            "logits_sha256": "74198e3f014371dd39cccbdf08ec80a62fb04b330073ebff2696088237535198",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          1890,
+          1386,
+          264,
+          73229,
+          430,
+          264,
+          33784,
+          278,
+          11,
+          11619,
+          11,
+          466,
+          61621,
+          448,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 198,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z09",
+        "text": "Complete the proverb \"Birds of a feather flock ___.\"",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.60223388671875,
+            "runner_up_logit": 18.228391647338867,
+            "logits_sha256": "83ea3694b21ec451d6c3f41d09f2640477d8541bb850505a480f4b4689a57225",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 19.551925659179688,
+            "runner_up_logit": 17.51565933227539,
+            "logits_sha256": "217054d3eafe1efd8553fb31a1a5e57b6e685df67c3dd2bb1f8ec3db0e934f9b",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 328,
+            "logit": 9.5408935546875,
+            "runner_up_logit": 8.971086502075195,
+            "logits_sha256": "c193328c15905582ef6368fe97ff8a07f770afcefb59729663b2f29b09f21fba",
+            "piece_hex": "2022",
+            "piece": " \"",
+            "pure_whitespace": false,
+            "pure_punctuation": true
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 10.378725051879883,
+            "runner_up_logit": 10.250468254089355,
+            "logits_sha256": "e2b3c2b621a2d5a8f3785f98aec3c3a9ffee846c502434d9a5209eb4d5ca04ce",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          12188,
+          279,
+          75749,
+          328,
+          63066,
+          82,
+          314,
+          264,
+          48102,
+          47090,
+          7201,
+          1149
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 328,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "2022",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z10",
+        "text": "Describe the texture of a ripe pear in one sentence.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.99444580078125,
+            "runner_up_logit": 16.8973331451416,
+            "logits_sha256": "b140975d9abfa021e9ab5187e8dc4c4bf57ed132bfca0cd16e1dc403333caf41",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 21.622852325439453,
+            "runner_up_logit": 16.916015625,
+            "logits_sha256": "ed4a9024647b7dbf3b191e2955e642521fbc6d584a025f7064c88c5b5ea0e27a",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 10.831172943115234,
+            "runner_up_logit": 9.28865909576416,
+            "logits_sha256": "038f9c2a6b74ae3d8e0710e6075b8eca947e57e605f46cd757c92661417d455d",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.271408081054688,
+            "runner_up_logit": 10.619863510131836,
+            "logits_sha256": "63d9191e74391cb7f47d3754a951ac5904d02f990dc81b4b70c1cbcddea20f85",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          72240,
+          279,
+          10124,
+          314,
+          264,
+          54800,
+          36442,
+          303,
+          799,
+          11316,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z11",
+        "text": "Alphabetize these words: denim, cotton, silk.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.875091552734375,
+            "runner_up_logit": 19.217609405517578,
+            "logits_sha256": "c065b5e25dbe25c41e9efb57c03b44f998758e82296f95f910b568ffa8a532c7",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.329086303710938,
+            "runner_up_logit": 18.934431076049805,
+            "logits_sha256": "e72caf9c377b902e5946d3e9f67bd5f19b837911ce5a1414ddd2c7096cb5c601",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 8.754340171813965,
+            "runner_up_logit": 8.466951370239258,
+            "logits_sha256": "dc3214c2a5f47e7ef5e784f92513fdd92f168343295d807f745e524e52bf5ee1",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.854804039001465,
+            "runner_up_logit": 11.356680870056152,
+            "logits_sha256": "2b94fd8b939e253da5cb17aa2c03edd16ae44d856b5630840060c0ba5e7c2289",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          2033,
+          17934,
+          537,
+          1439,
+          4105,
+          25,
+          61651,
+          11,
+          22787,
+          11,
+          38620,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z12",
+        "text": "What instrument measures the distance traveled by a car?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 18.96110725402832,
+            "runner_up_logit": 16.737842559814453,
+            "logits_sha256": "ba62616dd1c752c5c8f30f86e7101ea0c924a87725edc606641e62117c3c4ad3",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 19.958999633789062,
+            "runner_up_logit": 17.513595581054688,
+            "logits_sha256": "5df6d0bb5395b93f80cfbbc36b34f65755b59980de95bebe99574776add1b5e7",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 198,
+            "logit": 10.251592636108398,
+            "runner_up_logit": 9.880496978759766,
+            "logits_sha256": "cb961af195189e8066b13782fe6e44b6412b4c52b5e01759aa3a93826566e061",
+            "piece_hex": "0a",
+            "piece": "\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 12.486159324645996,
+            "runner_up_logit": 11.737859725952148,
+            "logits_sha256": "4d74fc93f71f7f6a1f46348ce9df2f8b3c9326f923762b962a9ee0a4b593614a",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          3710,
+          13736,
+          10633,
+          279,
+          5821,
+          29694,
+          539,
+          264,
+          1740,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 198,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z13",
+        "text": "Rewrite \"The drummer played the solo\" in the passive voice.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.968894958496094,
+            "runner_up_logit": 17.073368072509766,
+            "logits_sha256": "4c4872d95c1bb865c27ebb9948d5afebf97f12e8acf54a2de279a5987930dd1d",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.75308609008789,
+            "runner_up_logit": 17.041440963745117,
+            "logits_sha256": "9543ed4b604cfcb1194c5738ee1d4f8fe7f4f7042979e1a05b3dc1d3bf0e21ca",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 9.639238357543945,
+            "runner_up_logit": 8.310328483581543,
+            "logits_sha256": "98687f74cad4bd1c3ddf3d76e12778b42224e50462f142a80102a6748f2658be",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.138229370117188,
+            "runner_up_logit": 9.933158874511719,
+            "logits_sha256": "71b329f5969a355d0f94f0f12b7a668425c6d927fdc5e816875c2e8488690c4f",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          56491,
+          1205,
+          328,
+          760,
+          65653,
+          6141,
+          279,
+          13138,
+          1,
+          303,
+          279,
+          26974,
+          7497,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z14",
+        "text": "Suggest a name for a gallery beside a harbor.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.721233367919922,
+            "runner_up_logit": 15.112805366516113,
+            "logits_sha256": "6d70f7e7f0e0f82fe3307df1e524aa580732acda28a262f1fd3f0e89eb9fd67e",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 19.55904769897461,
+            "runner_up_logit": 17.246742248535156,
+            "logits_sha256": "19535aea3c08a515b4162ea70ad4b5d1d3b982f84aba0b79195ef6deb51ffcd6",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 10.126855850219727,
+            "runner_up_logit": 8.824468612670898,
+            "logits_sha256": "d23c47d5765b979ef84c2c1688c24a8ecf71a194948b1744f4b777b10851ac78",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.426486015319824,
+            "runner_up_logit": 11.130756378173828,
+            "logits_sha256": "a72a95b8eecded074f3fd19b64964c7dc9ec9ca5df2395934c000ca1a59c18e1",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          50,
+          3671,
+          264,
+          803,
+          364,
+          264,
+          17507,
+          28428,
+          264,
+          54517,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z15",
+        "text": "Convert 8500 milliliters to liters.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 22.138961791992188,
+            "runner_up_logit": 18.499343872070312,
+            "logits_sha256": "53e628c2f6d96f57b09b2d7584efbfebb1415b9bc7e8dcc66445bd6ee24a738a",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 21.816856384277344,
+            "runner_up_logit": 18.033329010009766,
+            "logits_sha256": "3d3c3793576b84d8923043c5bd87228ac4cf53f8053c0e0e646ecfff9059a78b",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 10.075132369995117,
+            "runner_up_logit": 9.038917541503906,
+            "logits_sha256": "bac14c9bf0e6ce08064f3c7c8c0f5ad76a654c2ffcb7432fe25e2c848ac36678",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 10.042293548583984,
+            "runner_up_logit": 9.583087921142578,
+            "logits_sha256": "f5c420405694704ff5e18cf3448eec0f7f057d1d40101f7351e890d2db4039f8",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          11670,
+          220,
+          23,
+          20,
+          15,
+          15,
+          2463,
+          3538,
+          382,
+          310,
+          89668,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z16",
+        "text": "What color do yellow and orange paint make when mixed?",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.253358840942383,
+            "runner_up_logit": 17.660228729248047,
+            "logits_sha256": "e923ced9774864240bc412e93bbcf172db3e2dc2a760a46af114227b9f4b6e30",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 20.53561782836914,
+            "runner_up_logit": 18.29681968688965,
+            "logits_sha256": "fd99ed2723ea57dabd5cbf63a1e1bfd5773133ebadb0a66e7afa9b46731ff1d3",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 8.959365844726562,
+            "runner_up_logit": 8.940633773803711,
+            "logits_sha256": "b84dd426aed93ee0fb3aec949463b2cef3537ee91b3b39ad815f1eda81980b46",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 30,
+            "logit": 9.167678833007812,
+            "runner_up_logit": 8.877786636352539,
+            "logits_sha256": "22c03dc68ff4436e8623af6dfcc1558ca1c2158c6b71a5e05920a49eb496f89c",
+            "piece_hex": "3f",
+            "piece": "?",
+            "pure_whitespace": false,
+            "pure_punctuation": true
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": true
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": true
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          3710,
+          1829,
+          635,
+          13358,
+          321,
+          18016,
+          5984,
+          1236,
+          948,
+          9238,
+          30
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 30,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "3f",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": true,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z17",
+        "text": "Return the first five positive multiples of thirteen as a JSON array.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 21.82828140258789,
+            "runner_up_logit": 16.548213958740234,
+            "logits_sha256": "392df3719d3231a29c38b4a99c6c2d1006ccc9c0ac3690e8d3379b61d2cf943a",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 21.325511932373047,
+            "runner_up_logit": 18.432113647460938,
+            "logits_sha256": "166c6f184c7d4599734bb5ca427e48c717cd5ad5aa3c306356d7df01be21199c",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 271,
+            "logit": 9.616913795471191,
+            "runner_up_logit": 8.557470321655273,
+            "logits_sha256": "60535e51002bb79e15911cd6f68cf2e3fe8c4d75a01e09a8e2b610074a947551",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.00521183013916,
+            "runner_up_logit": 9.873896598815918,
+            "logits_sha256": "907a300ba87ef5ebaaa9b8d666a3a78e8e144b2a84a07446f58c581c3fc967ee",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          5423,
+          279,
+          1118,
+          4097,
+          6572,
+          62862,
+          314,
+          58614,
+          430,
+          264,
+          4566,
+          1287,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 271,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "0a0a",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z18",
+        "text": "Write a polite invitation to a poetry reading in one sentence.",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 20.022743225097656,
+            "runner_up_logit": 14.561506271362305,
+            "logits_sha256": "d57714a8ab2cff41a90a0dedba11330e88da735414b5ea35dd582839ffb57732",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 19.429222106933594,
+            "runner_up_logit": 14.230056762695312,
+            "logits_sha256": "bf87185662a30c5171e855637a36a11b4114e8fc73a66b9d6de05cd8a072d5c8",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 9.271841049194336,
+            "runner_up_logit": 8.507012367248535,
+            "logits_sha256": "0840c3d4b29dee016caf9bf3e575c59057bf776e008bd21511e9d85ca3e67125",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 12.1720552444458,
+            "runner_up_logit": 9.736137390136719,
+            "logits_sha256": "77851a911cd14850479907b8c73a126651cc0592122e00335d634027ecaca6da",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          7734,
+          264,
+          46193,
+          27749,
+          310,
+          264,
+          30223,
+          5122,
+          303,
+          799,
+          11316,
+          13
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z19",
+        "text": "Extract the date from \"The contest ends on December 11.\"",
+        "predictions": {
+          "BASE": {
+            "top_id": 198,
+            "logit": 17.736263275146484,
+            "runner_up_logit": 17.67724609375,
+            "logits_sha256": "cc801a1df5c1d8a5b2e2d304472ef092d8bdd7aa5d35167ea9ad43ad4b2ecec8",
+            "piece_hex": "0a",
+            "piece": "\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 19.16853904724121,
+            "runner_up_logit": 18.339813232421875,
+            "logits_sha256": "d64f2eaa428bbdeaf4a983f5a5963c04ab1ea87a9663ef926d05c418f37a1ba8",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 13.452371597290039,
+            "runner_up_logit": 12.310762405395508,
+            "logits_sha256": "543843820e2f5e5bd9d36110e5a863001978f5feb7bf8281112227c497227184",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 198,
+            "logit": 10.91635799407959,
+            "runner_up_logit": 10.628141403198242,
+            "logits_sha256": "cd6c401eee98f0079ee73b63ae1944fe6b5b6b217203a7e5bb7d9c9314f6102f",
+            "piece_hex": "0a",
+            "piece": "\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": true,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          28014,
+          279,
+          2321,
+          494,
+          328,
+          760,
+          13414,
+          10029,
+          383,
+          6443,
+          220,
+          16,
+          16,
+          1149
+        ],
+        "independent_top_ids": {
+          "BASE": 198,
+          "NONWS": 220,
+          "RANDOM": 198,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a",
+          "NONWS": "20",
+          "RANDOM": "0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": true
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      },
+      {
+        "id": "z20",
+        "text": "Give the plural form of \"loaf\".",
+        "predictions": {
+          "BASE": {
+            "top_id": 271,
+            "logit": 19.052745819091797,
+            "runner_up_logit": 17.19365692138672,
+            "logits_sha256": "fd20cacdbe7bb665ffe640729352f8a683e04cc4b86131dc58963c573332cd92",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "TRIADIC": {
+            "top_id": 271,
+            "logit": 18.105241775512695,
+            "runner_up_logit": 16.814939498901367,
+            "logits_sha256": "f6a1b8d4944cb770451cf37fb0c24f6c80729a3f65b2ebda4cc969914a618139",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "NONWS": {
+            "top_id": 220,
+            "logit": 11.909379959106445,
+            "runner_up_logit": 11.648334503173828,
+            "logits_sha256": "dd8204cf8297502a9689f1544137c9886690412bf39bda26ed8ce3b68469aed9",
+            "piece_hex": "20",
+            "piece": " ",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          },
+          "RANDOM": {
+            "top_id": 271,
+            "logit": 11.22596549987793,
+            "runner_up_logit": 10.565458297729492,
+            "logits_sha256": "84e137cfdcda6296e4f0c29560a102bf73a4a23e20ff3146644d4ae7774b5ee1",
+            "piece_hex": "0a0a",
+            "piece": "\n\n",
+            "pure_whitespace": true,
+            "pure_punctuation": false
+          }
+        },
+        "changed": {
+          "TRIADIC": false,
+          "NONWS": true,
+          "RANDOM": false
+        },
+        "non_whitespace_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "non_punctuation_changed": {
+          "TRIADIC": false,
+          "NONWS": false,
+          "RANDOM": false
+        },
+        "input_ids": [
+          33963,
+          279,
+          37220,
+          1304,
+          314,
+          328,
+          379,
+          2492,
+          3158
+        ],
+        "independent_top_ids": {
+          "BASE": 271,
+          "NONWS": 220,
+          "RANDOM": 271,
+          "TRIADIC": 271
+        },
+        "independent_pieces_hex": {
+          "BASE": "0a0a",
+          "NONWS": "20",
+          "RANDOM": "0a0a",
+          "TRIADIC": "0a0a"
+        },
+        "independent_whitespace": {
+          "BASE": true,
+          "NONWS": true,
+          "RANDOM": true,
+          "TRIADIC": true
+        },
+        "independent_punctuation": {
+          "BASE": false,
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_changed": {
+          "NONWS": true,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_whitespace_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        },
+        "independent_non_punctuation_changed": {
+          "NONWS": false,
+          "RANDOM": false,
+          "TRIADIC": false
+        }
+      }
+    ],
+    "counts": {
+      "TRIADIC": 1,
+      "NONWS": 11,
+      "RANDOM": 4
+    },
+    "non_whitespace_counts": {
+      "TRIADIC": 0,
+      "NONWS": 1,
+      "RANDOM": 4
+    },
+    "non_punctuation_counts": {
+      "TRIADIC": 0,
+      "NONWS": 0,
+      "RANDOM": 1
+    },
+    "strictly_higher": false,
+    "punctuation_only_changes": {
+      "TRIADIC": 0,
+      "NONWS": 1,
+      "RANDOM": 3
+    },
+    "changed_ids": {
+      "TRIADIC": [
+        "z19"
+      ],
+      "NONWS": [
+        "z02",
+        "z03",
+        "z07",
+        "z08",
+        "z09",
+        "z11",
+        "z12",
+        "z16",
+        "z18",
+        "z19",
+        "z20"
+      ],
+      "RANDOM": [
+        "z02",
+        "z03",
+        "z05",
+        "z16"
+      ]
+    },
+    "non_whitespace_changed_ids": {
+      "TRIADIC": [],
+      "NONWS": [
+        "z09"
+      ],
+      "RANDOM": [
+        "z02",
+        "z03",
+        "z05",
+        "z16"
+      ]
+    },
+    "non_punctuation_changed_ids": {
+      "TRIADIC": [],
+      "NONWS": [],
+      "RANDOM": [
+        "z03"
+      ]
+    },
+    "whitespace_only_changes": {
+      "TRIADIC": 1,
+      "NONWS": 10,
+      "RANDOM": 0
+    },
+    "independent_counts": {
+      "NONWS": 11,
+      "RANDOM": 4,
+      "TRIADIC": 1
+    },
+    "independent_non_whitespace_counts": {
+      "NONWS": 1,
+      "RANDOM": 4,
+      "TRIADIC": 0
+    },
+    "independent_non_punctuation_counts": {
+      "NONWS": 0,
+      "RANDOM": 1,
+      "TRIADIC": 0
+    },
+    "independent_strictly_higher": false,
+    "punctuation_agreements": 80,
+    "non_punctuation_change_agreements": 60,
+    "denominator": 20,
+    "token_id_agreements": 80,
+    "piece_agreements": 80,
+    "whitespace_agreements": 80,
+    "change_agreements": 60,
+    "non_whitespace_change_agreements": 60,
+    "disagreements": 0,
+    "first_call_log_created_utc": "2026-12-08T05:19:26.796875+00:00",
+    "plan": {
+      "preregistration_commit": "a29fffa4904122455c779556ff2395091fb78adf",
+      "preregistration_sha256": "60a1a657646bf6efcc64fd21518d3b910e91be98a04bdb9cc25934e766a140d7",
+      "head": "b07b67274a7afc3b8ad2d6894bc756590c0ae93d",
+      "rankings_sha256": "c2ac17a9ecb9b115767c61ebc6bfcb0b73ea5aabbe703aae6681cbde25b4ea0c",
+      "arms": {
+        "BASE": [],
+        "TRIADIC": [
+          3,
+          4,
+          5,
+          9,
+          19
+        ],
+        "NONWS": [
+          11,
+          15,
+          21,
+          22,
+          36
+        ],
+        "RANDOM": [
+          2,
+          8,
+          14,
+          29,
+          39
+        ]
+      },
+      "factors": {
+        "BASE": 4.0,
+        "TRIADIC": 4.0,
+        "NONWS": 4.0,
+        "RANDOM": 4.0
+      },
+      "source_order": [
+        3,
+        4,
+        5,
+        9,
+        19
+      ],
+      "source_sha256": {
+        "triadic-study\\run.py": "339150e5ffded08d342022df8733e127c0e5cf6eef938b2d66da479fb43a80f3",
+        "triadic-study\\build\\capture.exe": "4d5684e65f24ea53f3fa0870b2c1a47787cdd8917bff871644745d06e07058fd",
+        "triadic-study\\build\\aperture.cpp": "9a41df90afe91894949ad15cdee2e4b3903460900d8c1a2187362057435ecacc",
+        "triadic-study\\primary.py": "6c39d9e12d6e764846952f8668ed4bd8c77069d884d247d91554211207756a55",
+        "triadic-second.py": "512e366ad42d0a2c2543e8356f2cd4ede818c2577e3f6959d148624bbeb7b02c",
+        "triadic-study\\rank\\items.json": "c89a91c2279efea35409175e736cbbd0f08b29677e33c4e0a59b3a7f98b3ce24",
+        "triadic-study\\test\\items.json": "a0841933de00040fba4759b5462f0d30930c30d8b836c7e023eaa1776f4ecc8a",
+        "triadic-study\\directions.json": "66b4547008addf62b800b12af55cdfe3c01df27de7c4a19ba740bcf61a69acdb",
+        "triadic-study\\build\\capture.cpp": "90d5c67ab4eaaf86ad09f97d4eb91add1886bbae23d1237b1fad2c968eca3a16",
+        "triadic-study\\decoder\\capture.cpp": "c60b212224be540292c566cc103bdbc124fb4ff84f277be1878c6b4a476ac549",
+        "triadic-study\\decoder\\capture.exe": "8f7d01ccc284d1feaec27ee393cacfd0ef779baaaa29748ccc62b23487c793e6",
+        "triadic-study\\verify.py": "7996138641dfb5bc5cde3648dbe5c64cea65b841a6673cac7eb36121ada6c321",
+        "triadic-study\\scores.py": "c04a4fd5c43bc21c911340ad2a1d6e6c3d48944edcf77208e3beace51a8ec433",
+        "triadic-study\\recover.py": "3a140b675d9bdb869c42d09a349807a4296f542ebc5478082a5869aa8fe33c38"
+      },
+      "locked_at": "2026-12-08T05:19:05.250974+00:00"
+    },
+    "processes": [
+      {
+        "arm": "BASE",
+        "started": "2026-12-08T05:19:05.251976+00:00",
+        "pid": 25232,
+        "exit_code": 0,
+        "finished": "2026-12-08T05:19:37.713089+00:00"
+      },
+      {
+        "arm": "TRIADIC",
+        "started": "2026-12-08T05:19:37.728275+00:00",
+        "pid": 2960,
+        "exit_code": 0,
+        "finished": "2026-12-08T05:20:03.930204+00:00"
+      },
+      {
+        "arm": "NONWS",
+        "started": "2026-12-08T05:20:03.943349+00:00",
+        "pid": 684,
+        "exit_code": 0,
+        "finished": "2026-12-08T05:20:28.372718+00:00"
+      },
+      {
+        "arm": "RANDOM",
+        "started": "2026-12-08T05:20:28.388439+00:00",
+        "pid": 23308,
+        "exit_code": 0,
+        "finished": "2026-12-08T05:20:50.742789+00:00"
+      }
+    ],
+    "intervention_checks": {
+      "verified_sites": 300,
+      "max_ratio_error": 3.8554411219138274e-08,
+      "max_relative_off_direction": 5.524349402702596e-07,
+      "max_relative_error": 5.539536524434844e-07,
+      "trace_sha256": {
+        "TRIADIC": "a8fecc5ea7015531621175b9ae81b689cedc9aa86164252c365c0150747c00aa",
+        "NONWS": "8d403d712736ef6b7b96bc91c4be825031e7d70465f5ec8a499df03fec95367e",
+        "RANDOM": "e27fb63c3447eb72aad1276e78be7c4900ca6fd7314e5c93db29b4e6020d127e"
+      }
+    },
+    "triadic_minus_control": {
+      "NONWS": 0,
+      "RANDOM": -1
+    }
+  },
+  "criterion_met": false
 }
