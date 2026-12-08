@@ -246,3 +246,23 @@ The ranking run began December 7 and finished December 8 in the original process
 The [raw results](triadic_angular_ranking_test.json) include all 64 pairwise absolute cosines, unrounded scores, sweep counts and individual predictions. Independent calculation of the matrix agreed within 10⁻¹². The separate 4× passes agreed on 320/320 top IDs. Both scorers agreed on all 1,960 ranking and 80 test IDs, decoded bytes and classifications, all 1,920 ranking and 60 test change comparisons, the first observed factors and the strict test comparison. All 2,220 intervention checks passed.
 
 The preregistered non-punctuation criterion was **not met** on the held-out set. **The HOLD remains until the preregistered criterion is met on held-out data.** This experiment did not assess correctness or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
+
+## Direction Density Ranking Test — Open
+
+**2026-12-08 · Stopped before ranking.** The [preregistered test](docs/PRE_REG_DIRECTION_DENSITY.md) required at least 16 accepted layers. The original rule accepted **8/40 (20%)** at layers **3, 4, 5, 9, 10, 11, 12 and 19**. No single rule accounted for the required 21 layers, so no relaxation or second recovery ran. The final density remained **8/40**.
+
+The replay used p01–p20 and all 800 verified captures. It reproduced all 969 accepted candidates across 32 of 780 prompt-layer pairs and all eight winning directions byte for byte. The angle tolerance was 0.05 radians and the relative magnitude tolerance was 0.10.
+
+| Decision | Layers | Count | Prompts with candidates per layer |
+| --- | --- | ---: | ---: |
+| Accepted | 3, 4, 5, 9, 10, 11, 12, 19 | 8 | 20 |
+| Rejected, magnitude primary | 8, 15, 20 | 3 | 20 |
+| Rejected, angle primary | None | 0 | — |
+| Rejected, every candidate failed both checks | 1, 2, 6, 7, 13, 14, 16–18, 21–39 | 28 | 20 |
+| Unavailable, no incoming pair | 0 | 1 | 0 |
+
+At layers 8, 15 and 20, respectively, 1, 2 and 1 prompts had a candidate that failed only magnitude. None had a candidate that failed only angle. The other 28 rejected layers had no single-rule misses. The search has no sign-flip test, separate magnitude floor or cross-prompt consistency check. The [raw audit](direction_density_ranking_test.json) records prompt counts, per-layer decisions and both errors for each of the 25,740 candidates.
+
+No scores, products, top five or random positions were computed. The 20 reserved prompts were unused. DENSITY, NONWS and RANDOM have no raw, non-whitespace or non-punctuation counts. The comparison against both controls was **not evaluated**.
+
+**The HOLD remains until the preregistered criterion is met on held-out data.** This audit did not run or establish the [Section 4 control](PAPER.md#4-control-that-must-be-passed-before-the-hypothesis-is-considered-observed).
